@@ -79,7 +79,7 @@ Lorsque les joueurs franchissent le seuil de la Maison de la Mort, les reliques 
 
 ### Palier supérieur
 
-Le portrait de la famille Durst est pendu dans le <span class="citation">Palier supérieur (p. 213)</span>. <a href="../Appendices/Non-Player%20Characters.md#en-thornboldt-thorn-durst">Thorn</a> y tient une poupée lugubre vêtue d’une robe de dentelle jaune. Une plaque sous le portrait porte l’inscription : *M. <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-gustav-durst">Gustav</a> et Mme <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-elisabeth-durst">Elisabeth Durst</a>, avec leurs deux enfants, <a href="../Appendices/Non-Player%20Characters.md#en-rosavalda-rose-durst">Rosavalda</a> et <a href="../Appendices/Non-Player%20Characters.md#en-thornboldt-thorn-durst">Thornboldt</a>.*<sup><a href="https://www.reddit.com/r/CurseofStrahd/comments/8sfpkn/fleshing_out_curse_of_strahd_part_2_entering/">1</a></sup>
+Le portrait de la famille Durst est pendu dans le <span class="citation">Palier supérieur (p. 213)</span>. <a href="../Appendices/Non-Player%20Characters.md#en-thornboldt-thorn-durst">Thorn</a> y tient une poupée lugubre vêtue d’une robe de dentelle jaune. Une plaque sous le portrait porte l’inscription : *M. <a href="../Appendices/Non-Player%20Characters.md#de-gustav-durst">Gustav</a> et Mme <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-elisabeth-durst">Elisabeth Durst</a>, avec leurs deux enfants, <a href="../Appendices/Non-Player%20Characters.md#en-rosavalda-rose-durst">Rosavalda</a> et <a href="../Appendices/Non-Player%20Characters.md#en-thornboldt-thorn-durst">Thornboldt</a>.*<sup><a href="https://www.reddit.com/r/CurseofStrahd/comments/8sfpkn/fleshing_out_curse_of_strahd_part_2_entering/">1</a></sup>
 
 ![[The Durst Family.webp]]
 
@@ -154,7 +154,7 @@ Un joueur qui examine le vestiaire attenant au grand hall peut apercevoir une en
 <div class="description" style="text-align:center; padding: 15px;">
 Vous êtes cordialement invités à rejoindre
 <div style="height: 3px;"></div>
-<strong>M. <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-gustav-durst">GUSTAV</a> ET Mme <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-elisabeth-durst">ELISABETH DURST</a></strong>
+<strong>M. <a href="../Appendices/Non-Player%20Characters.md#de-gustav-durst">GUSTAV</a> ET Mme <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-elisabeth-durst">ELISABETH DURST</a></strong>
 <div style="height: 3px;"></div>
 pour célébrer le premier anniversaire du moulin Durst.
 <div style="height: 3px;"></div>
@@ -192,7 +192,7 @@ Si les joueurs poursuivent, lisez :
 
 Les jouets abandonnés sont anciens et témoignent de nombreux raccommodages et rapiéçages. Des lettres maladroitement brodées sur leur ventre indiquent respectivement <a href="../Appendices/Non-Player%20Characters.md#en-rosavalda-rose-durst">ROSE</a> et <a href="../Appendices/Non-Player%20Characters.md#en-thornboldt-thorn-durst">THORN</a>.
 
-Outre son contenu habituel, l’armoire de l’est renferme cinq carreaux d’arbalète argentés mêlés aux soixante autres carreaux. L’armoire nord contient également une broderie enfantine encadrée, représentant un garçon et une fille tenant les mains d’une jeune femme, accompagnés des mots maladroitement cousus POUR MADEMOISELLE <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-klara">KLARA</a>. Le visage de la jeune femme a été lacéré et découpé.
+Outre son contenu habituel, l’armoire de l’est renferme cinq carreaux d’arbalète argentés mêlés aux soixante autres carreaux. L’armoire nord contient également une broderie enfantine encadrée, représentant un garçon et une fille tenant les mains d’une jeune femme, accompagnés des mots maladroitement cousus POUR MADEMOISELLE <a href="../Appendices/Non-Player%20Characters.md#de-klara">KLARA</a>. Le visage de la jeune femme a été lacéré et découpé.
 
 Dès que plus aucun joueur ne les regarde, les trois loups empaillés se déplacent. Lorsque les joueurs les observent de nouveau, le grand loup gris se tient à côté du petit loup brun, et le premier loup gris s’est tourné vers les autres en montrant les crocs.
 
@@ -291,7 +291,7 @@ Cette pièce correspond dans l’ensemble à la description de <span class="cita
 
 ***Le clavecin.*** Un joueur qui examine le clavecin constate qu’une touche semble rester enfoncée. En examinant l’intérieur, il en découvre la cause : un morceau de parchemin roulé, glissé sous une corde.
 
-Le parchemin est une partition manuscrite pour clavecin, intitulée *Valse pour <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-klara">Klara</a>*. Si quelqu’un l’interprète au clavecin, lisez :
+Le parchemin est une partition manuscrite pour clavecin, intitulée *Valse pour <a href="../Appendices/Non-Player%20Characters.md#de-klara">Klara</a>*. Si quelqu’un l’interprète au clavecin, lisez :
 
 <p><audio src="../audio/Valse_pour_Klara_2.mp3" title="Valse pour Klara 2"></audio></p>
 
@@ -299,7 +299,7 @@ Le parchemin est une partition manuscrite pour clavecin, intitulée *Valse pour 
 
 <div class="description">
 <p>Vos doigts se posent sur les touches et les notes résonnent, emplissant la pièce silencieuse et poussiéreuse d’une mélodie lancinante. À mesure que vous jouez, la musique semble prendre vie ; vos mains se déplacent d’elles-mêmes sur le clavier, comme guidées par une force invisible.</p>
-<p>Sur le pourtour de la pièce, des silhouettes spectrales se matérialisent, tournoyant et se croisant en une danse fantomatique menée par la mélodie. La plupart vous sont inconnues, mais vous en reconnaissez deux : <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-elisabeth-durst">Elisabeth Durst</a>, dans un coin, qui regarde l’apparition de <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-gustav-durst">Gustav</a> danser avec une belle jeune femme aux vêtements modestes.</p>
+<p>Sur le pourtour de la pièce, des silhouettes spectrales se matérialisent, tournoyant et se croisant en une danse fantomatique menée par la mélodie. La plupart vous sont inconnues, mais vous en reconnaissez deux : <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-elisabeth-durst">Elisabeth Durst</a>, dans un coin, qui regarde l’apparition de <a href="../Appendices/Non-Player%20Characters.md#de-gustav-durst">Gustav</a> danser avec une belle jeune femme aux vêtements modestes.</p>
 <p>Les yeux d’<a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-elisabeth-durst">Elisabeth</a> se plissent en un regard froid et furieux. Les danseurs n’y prêtent guère attention ; la musique accélère tandis que les esprits tourbillonnent au rythme du crescendo du clavecin.</p>
 <p>D’un geste vif, <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-elisabeth-durst">Elisabeth</a> saisit un pendentif à son cou spectral : un <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-campagne-amber-shard">éclat d’ambre</a> chatoyant suspendu à un cordon de brume éthérée. Lorsque son poing fantomatique se referme sur lui, ses yeux brillent d’une vive lueur ambrée et menaçante, et les danseurs se dissipent, balayés comme par un vent invisible.</p>
 <p>L’apparition d’<a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-elisabeth-durst">Elisabeth</a> s’attarde un instant avant de disparaître à son tour. Un bruit résonne alors dans la pièce : un raclement sourd de bois provenant de la salle de l’autre côté du couloir. Le sol tremble légèrement et vous entendez un fracas sur la cheminée. Deux figurines d’albâtre sont tombées de leur place : l’une renversée sur le côté, l’autre brisée sur le sol.</p>
@@ -307,7 +307,7 @@ Le parchemin est une partition manuscrite pour clavecin, intitulée *Valse pour 
 
 En examinant les figurines tombées, un joueur constate que celle renversée sur le côté est fissurée au visage, aux bras et au torse, et représente une jeune danseuse élancée. La figurine brisée a éclaté en dizaines de morceaux ; elle semble avoir représenté un bel homme plus âgé. Une troisième figurine, une danseuse, reste fièrement dressée sur la cheminée, à l’endroit où elles se trouvaient toutes trois.
 
-Jouer la *Valse pour <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-klara">Klara</a>* fait également pivoter l’étagère de la [bibliothèque](#en-library), mais pas la porte derrière elle, dévoilant la porte secrète verrouillée. (Le raclement est celui de l’étagère sur le sol.)
+Jouer la *Valse pour <a href="../Appendices/Non-Player%20Characters.md#de-klara">Klara</a>* fait également pivoter l’étagère de la [bibliothèque](#en-library), mais pas la porte derrière elle, dévoilant la porte secrète verrouillée. (Le raclement est celui de l’étagère sur le sol.)
 <a id="en-library" data-traduction="ancre"></a>
 ### Bibliothèque
 <span class="citation"><em>Cette scène se déroule dans l’annexe B : zone 8.</em></span>
@@ -331,7 +331,7 @@ Cette pièce correspond dans l’ensemble à la description de <span class="cita
 <p>Mon dévouement envers vos chers enfants rend cette décision difficile, mais j’ai pris l’initiative de trouver une solution qui, je l’espère, conviendra à votre foyer. Une bonne connaissance possède de l’expérience dans la garde des enfants ; je crois qu’elle pourrait me remplacer sans difficulté durant mon congé temporaire.</p>
 <p>Je sais que ma demande comporte certaines complications. Toutefois, mes années au service de votre famille m’ont permis de mesurer votre compréhension et votre compassion. J’ai véritablement le sentiment d’être devenue un membre de cette famille, et je me réjouis de mettre au monde un nouveau membre de celle-ci.</p>
 <p>Bien sincèrement,</p>
-<p><a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-klara">Klara</a></p>
+<p><a href="../Appendices/Non-Player%20Characters.md#de-klara">Klara</a></p>
 </div>
 
 Le tiroir supérieur du bureau contient désormais plusieurs reçus pour des bougies, des dagues et de l’encens, plutôt que la clé de la [chambre des enfants](#en-childrens-room).
@@ -505,7 +505,7 @@ Cette pièce correspond dans l’ensemble à la description de <span class="cita
 
 ***Le livre.*** Le <a href="https://www.aidedd.org/regles/equipement/materiel/">livre</a> est un exemplaire couvert de toiles d’araignée d’un roman sentimental grivois intitulé *Des lèvres de sang bleu*. Il raconte l’idylle entre une paysanne et un riche duc.
 
-***La chambre du bébé.*** La porte de la chambre du bébé est fermée. Quiconque s’en approche entend une jeune femme fredonner doucement. (Un joueur qui a déjà lu ou entendu la partition du [salon de musique](#en-conservatory) reconnaît la mélodie de la *Valse pour <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-klara">Klara</a>*.)
+***La chambre du bébé.*** La porte de la chambre du bébé est fermée. Quiconque s’en approche entend une jeune femme fredonner doucement. (Un joueur qui a déjà lu ou entendu la partition du [salon de musique](#en-conservatory) reconnaît la mélodie de la *Valse pour <a href="../Appendices/Non-Player%20Characters.md#de-klara">Klara</a>*.)
 
 Si un joueur entre, le fredonnement cesse brusquement. Lisez :
 
@@ -564,7 +564,7 @@ Les joueurs peuvent reconnaître la poupée que <a href="../Appendices/Non-Playe
 
 La boîte à musique contient un couteau à dépecer rouillé et ensanglanté.
 
-Elle contient aussi un parchemin roulé qui porte, sous le mot RECRUTEMENT, une douzaine de noms baroviens. (Ce sont les fidèles que réunissait Elisabeth sous son toit ; voir la lettre de <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-strahd-von-zarovich">Strahd</a> dans la [pièce secrète](#en-secret-room).)
+Elle contient aussi un parchemin roulé qui porte, sous le mot RECRUTEMENT, une douzaine de noms baroviens. (Ce sont les fidèles que réunissait <a href="../Appendices/Non-Player%20Characters.md#de-elisabeth-durst">Elisabeth</a> sous son toit ; voir la lettre de <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-strahd-von-zarovich">Strahd</a> dans la [pièce secrète](#en-secret-room).)
 
 Lorsque les joueurs quittent la pièce, le fauteuil commence à se balancer doucement et la boîte à musique s’ouvre et joue. Un fredonnement maternel flotte dans l’air pendant deux mesures, puis devient faux et déformé avant de s’interrompre violemment en un cri strident. Le fauteuil s’immobilise alors.
 <a id="en-childrens-room" data-traduction="ancre"></a>
@@ -584,7 +584,7 @@ Lorsque les joueurs y entrent pour la première fois, lisez :
 <p>Et ces vêtements, malgré les ravages du temps, vous les reconnaissez.</p>
 </div>
 
-Les restes du nourrisson sont ceux de <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-walter-durst">Walter</a>, le fils de <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-gustav-durst">Gustav</a> et de <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-klara">Klara</a>. Son esprit n’apparaît jamais.
+Les restes du nourrisson sont ceux de <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-walter-durst">Walter</a>, le fils de <a href="../Appendices/Non-Player%20Characters.md#de-gustav-durst">Gustav</a> et de <a href="../Appendices/Non-Player%20Characters.md#de-klara">Klara</a>. Son esprit n’apparaît jamais.
 
 ![[Rose and Thorn.webp]]
 
@@ -604,7 +604,7 @@ Les restes du nourrisson sont ceux de <a href="../Appendices/Index%20des%20perso
 >
 > ***Moral au combat.*** Dans un combat, <a href="../Appendices/Non-Player%20Characters.md#en-rosavalda-rose-durst">Rose</a> implorerait les adversaires de faire la paix, mais s’enfuirait avec <a href="../Appendices/Non-Player%20Characters.md#en-thornboldt-thorn-durst">Thorn</a> si cela s’avérait impossible.
 >
-> ***Relations.*** <a href="../Appendices/Non-Player%20Characters.md#en-rosavalda-rose-durst">Rose</a> est la sœur aînée de <a href="../Appendices/Non-Player%20Characters.md#en-thornboldt-thorn-durst">Thorn</a> Durst, la demi-sœur de <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-walter-durst">Walter Durst</a> et l’aînée des enfants d’<a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-elisabeth-durst">Elisabeth</a> et de <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-gustav-durst">Gustav Durst</a>.
+> ***Relations.*** <a href="../Appendices/Non-Player%20Characters.md#en-rosavalda-rose-durst">Rose</a> est la sœur aînée de <a href="../Appendices/Non-Player%20Characters.md#en-thornboldt-thorn-durst">Thorn</a> Durst, la demi-sœur de <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-walter-durst">Walter Durst</a> et l’aînée des enfants d’<a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-elisabeth-durst">Elisabeth</a> et de <a href="../Appendices/Non-Player%20Characters.md#de-gustav-durst">Gustav Durst</a>.
 
 > [!profile]+ **Profil : <a href="../Appendices/Non-Player%20Characters.md#en-thornboldt-thorn-durst">Thornboldt « Thorn » Durst</a>**
 >
@@ -622,13 +622,13 @@ Les restes du nourrisson sont ceux de <a href="../Appendices/Index%20des%20perso
 >
 > ***Moral au combat.*** Dans un combat, <a href="../Appendices/Non-Player%20Characters.md#en-thornboldt-thorn-durst">Thorn</a> se recroquevillerait en pleurant et supplierait <a href="../Appendices/Non-Player%20Characters.md#en-rosavalda-rose-durst">Rose</a> de venir le sauver.
 >
-> ***Relations.*** <a href="../Appendices/Non-Player%20Characters.md#en-thornboldt-thorn-durst">Thorn</a> est le frère cadet de <a href="../Appendices/Non-Player%20Characters.md#en-rosavalda-rose-durst">Rose</a> Durst, le demi-frère de <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-walter-durst">Walter Durst</a> et le plus jeune enfant d’<a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-elisabeth-durst">Elisabeth</a> et de <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-gustav-durst">Gustav Durst</a>.
+> ***Relations.*** <a href="../Appendices/Non-Player%20Characters.md#en-thornboldt-thorn-durst">Thorn</a> est le frère cadet de <a href="../Appendices/Non-Player%20Characters.md#en-rosavalda-rose-durst">Rose</a> Durst, le demi-frère de <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-walter-durst">Walter Durst</a> et le plus jeune enfant d’<a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-elisabeth-durst">Elisabeth</a> et de <a href="../Appendices/Non-Player%20Characters.md#de-gustav-durst">Gustav Durst</a>.
 
 De son vivant, <a href="../Appendices/Non-Player%20Characters.md#en-rosavalda-rose-durst">Rose</a> était une apprentie magicienne. Elle avait découvert un petit <a href="https://www.aidedd.org/regles/equipement/materiel/">grimoire</a> dans la bibliothèque de son père et copié avec grand soin les sorts mineurs _Réparation_, _Lumière_ et _Poigne électrique_ dans son journal.<sup><a href="https://www.reddit.com/r/dndnext/comments/49bvms/notes_from_running_death_house/">4</a></sup>
 
 Tandis que les enfants <a href="https://www.aidedd.org/dnd/monstres.php?vf=fantome">fantômes</a> <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-dnd-ghost-monstre"><sup>fiche</sup></a> parlent aux joueurs, <a href="../Appendices/Non-Player%20Characters.md#en-thornboldt-thorn-durst">Thorn</a> fait léviter l’un de ses jouets, qui tombe et se brise. <a href="../Appendices/Non-Player%20Characters.md#en-rosavalda-rose-durst">Rose</a> le répare aussitôt avec son sort _Réparation_. Si les joueurs commentent son usage de la magie, elle leur révèle timidement où se trouve son journal, caché dans la taie d’oreiller couverte de toiles d’araignée de son lit.
 
-Outre ses sorts mineurs, le journal vieilli et délavé de <a href="../Appendices/Non-Player%20Characters.md#en-rosavalda-rose-durst">Rose</a> contient des notes sur ses études, ses amis, son petit frère, sa nourrice (« Mademoiselle <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-klara">Klara</a> ») et les disputes entre ses parents. (<a href="../Appendices/Non-Player%20Characters.md#en-rosavalda-rose-durst">Rose</a> ne sait rien du contenu de ces querelles.)
+Outre ses sorts mineurs, le journal vieilli et délavé de <a href="../Appendices/Non-Player%20Characters.md#en-rosavalda-rose-durst">Rose</a> contient des notes sur ses études, ses amis, son petit frère, sa nourrice (« Mademoiselle <a href="../Appendices/Non-Player%20Characters.md#de-klara">Klara</a> ») et les disputes entre ses parents. (<a href="../Appendices/Non-Player%20Characters.md#en-rosavalda-rose-durst">Rose</a> ne sait rien du contenu de ces querelles.)
 
 <a href="../Appendices/Non-Player%20Characters.md#en-rosavalda-rose-durst">Rose</a> et <a href="../Appendices/Non-Player%20Characters.md#en-thornboldt-thorn-durst">Thorn</a> demandent aux joueurs d’emporter leurs os s’ils s’échappent, ainsi que ceux de <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-walter-durst">Walter</a>, pour les enterrer dehors, dans la clairière, au pied du grand cerisier.
 
@@ -636,7 +636,7 @@ La maison de poupée contient de petites figurines représentant, en miniatures 
 
 Avant que les joueurs ne quittent la chambre, <a href="../Appendices/Non-Player%20Characters.md#en-thornboldt-thorn-durst">Thorn</a> demande timidement si <a href="../Appendices/Non-Player%20Characters.md#en-rosavalda-rose-durst">Rose</a> et lui peuvent accompagner les joueurs pour les aider.
 
-**_Jalon_**. Rencontrer les fantômes de Rose et de Thorn constitue un jalon de l’histoire. Lorsque les joueurs quittent la chambre des enfants, **accordez 200 PX à chaque joueur**.
+**_Jalon_**. Rencontrer les fantômes de <a href="../Appendices/Non-Player%20Characters.md#en-rosavalda-rose-durst">Rose</a> et de <a href="../Appendices/Non-Player%20Characters.md#en-thornboldt-thorn-durst">Thorn</a> constitue un jalon de l’histoire. Lorsque les joueurs quittent la chambre des enfants, **accordez 200 PX à chaque joueur**.
 <a id="en-storage-room-2" data-traduction="ancre"></a>
 ### Débarras
 <span class="citation"><em>Cette scène se déroule dans l’annexe B : zone 18.</em></span>
@@ -778,7 +778,7 @@ Lorsque la première forme tombe à 0 point de vie, lisez :
 
 <a id="de-melodie"></a>
 
-***La Valse pour <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-klara">Klara</a>.*** Une fois pendant le combat, un joueur qui connaît la *Valse pour <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-klara">Klara</a>* (voir le [salon de musique](#en-conservatory) et la [suite de la nourrice](#en-nursemaids-suite)) peut consacrer son action à la fredonner ou à la jouer en évoquant <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-klara">Klara</a> ou <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-walter-durst">Walter</a>. <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-elisabeth-durst">Elisabeth</a> s’arrête, les mains plaquées sur les oreilles, et siffle : « Pas cette chanson. Pas dans ma maison. » Elle perd sa réaction jusqu’au début de son prochain tour et a le désavantage à ses jets d’attaque jusqu’à la fin de son prochain tour. Sous sa forme de nothic, elle expose aussi son œil, comme le décrit son trait *Œil béant*.
+***La Valse pour <a href="../Appendices/Non-Player%20Characters.md#de-klara">Klara</a>.*** Une fois pendant le combat, un joueur qui connaît la *Valse pour <a href="../Appendices/Non-Player%20Characters.md#de-klara">Klara</a>* (voir le [salon de musique](#en-conservatory) et la [suite de la nourrice](#en-nursemaids-suite)) peut consacrer son action à la fredonner ou à la jouer en évoquant <a href="../Appendices/Non-Player%20Characters.md#de-klara">Klara</a> ou <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-walter-durst">Walter</a>. <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-elisabeth-durst">Elisabeth</a> s’arrête, les mains plaquées sur les oreilles, et siffle : « Pas cette chanson. Pas dans ma maison. » Elle perd sa réaction jusqu’au début de son prochain tour et a le désavantage à ses jets d’attaque jusqu’à la fin de son prochain tour. Sous sa forme de nothic, elle expose aussi son œil, comme le décrit son trait *Œil béant*.
 
 <a id="en-a2h-escape-from-death-house" data-traduction="ancre"></a>
 ## A2g. S’échapper de la Maison de la Mort
