@@ -153,9 +153,54 @@
       {"id": "n1795508677934", "x": 114, "y": 124, "texte": "Abortif ->"}
     ],
     "lumieres": [
-      {"id": "l1795172141291", "x": 1241, "y": 129, "vive": 4.0, "faible": 1.0, "teinte": "chaude"},
+      {"id": "l1795172141291", "x": 1140, "y": 228, "vive": 4.0, "faible": 1.0, "teinte": "chaude"},
       {"id": "l1795172240872", "x": 795, "y": 803, "vive": 4.0, "faible": 1.0, "teinte": "chaude"},
       {"id": "l1795172249706", "x": 278, "y": 804, "vive": 4.0, "faible": 1.0, "teinte": "chaude"}
+    ]
+  },
+  "images/Act I - Into the Mists/Arc B - Welcome to Barovia/Eastern-Barricades_BattleMap_34x21.webp": {
+    "nom": "00-Barricades",
+    "grille": {"cols": 34, "rows": 21, "x": 7.7, "y": 3.6, "l": 1518.2, "h": 1011.1},
+    "lumiere": "penombre",
+    "penombre": 0.85,
+    "joueurs": [
+      [1, 9],
+      [1, 11],
+      [1, 12],
+      [1, 13],
+      [1, 10]
+    ],
+    "grilleStyle": {"visible": false, "nettete": 22, "couleur": "#ffffff", "epaisseur": 1.0},
+    "murs": {"format": "deflate", "empreinte": "75172dc5", "e": {"auto": false, "tolerance": 20, "taille": 16, "boites": [], "exclus": []}, "detecte": "7cExAQAAAMKg9U9tDQ+gAAAAAAAAAAAAAACAdwM=", "ajouts": "7cExAQAAAMKg9U9tDQ+gAAAAAAAAAAAAAACAdwM=", "retraits": "7cExAQAAAMKg9U9tDQ+gAAAAAAAAAAAAAACAdwM="},
+    "lumieres": [
+      {"id": "l1795704924964", "x": 409, "y": 284, "vive": 3.0, "faible": 6.0, "teinte": "chaude"},
+      {"id": "l1795704930250", "x": 435, "y": 525, "vive": 3.0, "faible": 6.0, "teinte": "chaude"},
+      {"id": "l1795704931448", "x": 406, "y": 741, "vive": 3.0, "faible": 6.0, "teinte": "chaude"},
+      {"id": "l1795704932796", "x": 126, "y": 331, "vive": 2.0, "faible": 1.0, "teinte": "chaude"},
+      {"id": "l1795705191342", "x": 8, "y": 570, "vive": 0.0, "faible": 8.0, "teinte": "chaude"}
+    ]
+  },
+  "images/Act I - Into the Mists/Arc B - Welcome to Barovia/Town-Square_4k_NoGrid_30x20_136PPI_Gloom_Fog_BattleMap_30x20.jpg": {
+    "nom": "01-Place",
+    "grille": {"cols": 30, "rows": 20, "x": 0.0, "y": 0.0, "l": 1536.0, "h": 1024.0},
+    "lumiere": "penombre",
+    "penombre": 0.75,
+    "joueurs": [
+      [26, 3],
+      [27, 3],
+      [25, 3],
+      [24, 4],
+      [27, 4]
+    ],
+    "murs": {"format": "deflate", "empreinte": "75172dc5", "e": {"auto": false, "tolerance": 20, "taille": 16, "boites": [], "exclus": []}, "detecte": "7cExAQAAAMKg9U9tDQ+gAAAAAAAAAAAAAACAdwM=", "ajouts": "7cExAQAAAMKg9U9tDQ+gAAAAAAAAAAAAAACAdwM=", "retraits": "7cExAQAAAMKg9U9tDQ+gAAAAAAAAAAAAAACAdwM="},
+    "lumieres": [
+      {"id": "l1795706815263", "x": 838, "y": 422, "vive": 3.0, "faible": 6.0, "teinte": "chaude"},
+      {"id": "l1795706876697", "x": 1173, "y": 65, "vive": 1.0, "faible": 2.0, "teinte": "chaude"},
+      {"id": "l1795708064250", "x": 248, "y": 213, "vive": 1.0, "faible": 2.0, "teinte": "chaude"},
+      {"id": "l1795708066964", "x": 169, "y": 423, "vive": 1.0, "faible": 2.0, "teinte": "chaude"},
+      {"id": "l1795708069089", "x": 412, "y": 408, "vive": 1.0, "faible": 2.0, "teinte": "chaude"},
+      {"id": "l1795708140802", "x": 1517, "y": 58, "vive": 1.0, "faible": 2.0, "teinte": "chaude"},
+      {"id": "l1795708151278", "x": 1513, "y": 982, "vive": 1.0, "faible": 2.0, "teinte": "chaude"}
     ]
   },
   "images/Act I - Into the Mists/Prologue - Le Feu et les Brumes/Prologue-Le_Feu_et_les_Brumes_57504a1f_BattleMap_16x12.jpg": {
