@@ -202,7 +202,7 @@ Une fois dans la taverne, <a href="../Appendices/Non-Player%20Characters.md#en-i
 Peu après qu'<a href="../Appendices/Non-Player%20Characters.md#en-ismark-kolyanovich">Ismark</a> commence à répondre aux questions des joueurs, lisez :
 
 <div class="description">
-<p>Un coup retentit sur une table voisine et attire votre regard vers un homme assis non loin, dont le poing serré tremble encore contre le bois. Il est trapu, ses cheveux grisonnants sont gras et clairsemés, et il porte un manteau rapiécé, très usé. Une grimace déforme son visage lorsqu'il tourne ses yeux sombres vers votre groupe. « Il faut être fou pour se fier à <a href="../Appendices/Non-Player%20Characters.md#en-ismark-kolyanovich">Ismark</a> le <em>Petit</em>, grince-t-il en dévisageant chacun de vous. Vous feriez mieux de chercher meilleure compagnie, avant de finir sous terre avec les derniers imbéciles qui lui ont fait confiance. »</p>
+<p>Un coup retentit sur une table voisine et attire votre regard vers un homme assis non loin, dont le poing serré tremble encore contre le bois. Il est trapu, ses cheveux grisonnants sont gras et clairsemés, et il porte un manteau rapiécé, très usé. Une grimace déforme son visage lorsqu'il tourne ses yeux sombres vers votre groupe. « Il faut être fou pour se fier à <a href="../Appendices/Non-Player%20Characters.md#en-ismark-kolyanovich">Ismark</a> le <em>Moindre</em>, grince-t-il en dévisageant chacun de vous. Vous feriez mieux de chercher meilleure compagnie, avant de finir sous terre avec les derniers imbéciles qui lui ont fait confiance. »</p>
 </div>
 
 ![[Bildrath_transparent.webp]]
