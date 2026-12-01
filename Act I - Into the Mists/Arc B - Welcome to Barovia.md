@@ -86,6 +86,8 @@ Si les joueurs s'éloignent ensuite du cadavre de <a href="../Appendices/Non-Pla
 
 Les joueurs sortent des bois de Svalich après avoir parcouru 2 km en vingt minutes depuis le cadavre de <a href="../Appendices/Non-Player%20Characters.md#pnj-dalvan-olensky">Dalvan</a>. À leur arrivée, lisez :
 
+<p><audio src="../audio/Valée.mp3" title="Valée"></audio></p>
+
 ![[Arc_B-Welcome_to_Barovia_48e6360e_2.webp]]
 
 <div class="description">
@@ -105,6 +107,8 @@ Le trajet jusqu'aux abords du village mesure 3 km et dure quarante minutes.
 <a id="en-b5a-the-barricade" data-traduction="ancre"></a>
 ## B5a. La barricade
 Cette scène se déroule pour l'essentiel comme indiqué dans <span class="citation">Approche du village (p. 41)</span>. Modifiez toutefois la description comme suit :
+
+<p><audio src="../audio/Entrée.mp3" title="Entrée"></audio></p>
 
 <div class="description">
 <p>La matinée avance, le ciel couvert s'éclaircit d'un gris terne et lugubre, et les abords du village se dessinent plus nettement. Une tranchée entoure les habitations : 1,50 m de large, autant de profondeur, et des centaines de pieux aiguisés dressés dans la terre comme des dents irrégulières. Plus loin, à côté d'un haut tas de bois calciné, la route franchit un pont de fortune. Au-delà, le sol boueux cède la place à des pavés mouillés et glissants.</p>
@@ -146,7 +150,7 @@ L'homme est <a href="../Appendices/Non-Player%20Characters.md#en-ismark-kolyanov
 
 <a href="../Appendices/Non-Player%20Characters.md#en-ismark-kolyanovich">Ismark</a> invite alors aimablement les joueurs à franchir une section amovible de la barricade et leur souhaite la bienvenue. Il avoue toutefois craindre qu'ils soient arrivés à un mauvais moment : une horde de morts-vivants assiège le village depuis plusieurs nuits.
 
-Après s'être assuré que la barricade est presque réparée, <a href="../Appendices/Non-Player%20Characters.md#en-ismark-kolyanovich">Ismark</a> invite les joueurs à le rejoindre à la taverne du Sang de la Vigne, au centre du village, pour poursuivre leur conversation autour d'un verre. (« Nous avons au moins trois heures avant le crépuscule, dit-il en scrutant le ciel gris. Cela devrait nous laisser assez de temps avant le retour des morts. »)
+Après s'être assuré que la barricade est presque réparée, <a href="../Appendices/Non-Player%20Characters.md#en-ismark-kolyanovich">Ismark</a> invite les joueurs à le rejoindre à la taverne du Sang de la Vigne, au centre du village, pour poursuivre leur conversation autour d'un verre. (« **Nous avons au moins trois heures avant le crépuscule, dit-il en scrutant le ciel gris. Cela devrait nous laisser assez de temps avant le retour des morts.** »)
 
 Si les joueurs acceptent, <a href="../Appendices/Non-Player%20Characters.md#en-muriel-vinshaw">Muriel</a> les suit jusqu'à la place du village, restant dans les airs au-dessus d'eux et les observant avec un vif intérêt.
 
@@ -160,6 +164,8 @@ Si les joueurs acceptent, <a href="../Appendices/Non-Player%20Characters.md#en-m
 <a id="en-b5b-the-town-square" data-traduction="ancre"></a>
 ## B5b. La place du village
 Pendant que les joueurs et <a href="../Appendices/Non-Player%20Characters.md#en-ismark-kolyanovich">Ismark</a> traversent les rues, lisez :
+
+<p><audio src="../audio/Place.mp3" title="Place"></audio></p>
 
 ![[Ismark the Great.webp]]
 

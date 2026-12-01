@@ -1,5 +1,9 @@
 Les versions 3.0 et suivantes décrivent les travaux de **Curse of Strahd De-Reloaded**, par **LazyLuigi**. Le journal original de **DragnaCarta**, traduit en français, est conservé ensuite sans modification de ses dates.
 
+<a id="de-pistes-audio-arc-b-2026-12-01"></a>
+# Correctif 3.5.0.20 (1er décembre 2026)
+* Ajout de trois pistes audio dans [Arc B : Bienvenue en Barovie](../Act%20I%20-%20Into%20the%20Mists/Arc%20B%20-%20Welcome%20to%20Barovia.md) : à la sortie des bois de Svalich, à la barricade et sur la place du village.
+
 <a id="de-illustrations-arc-b-2026-12-01"></a>
 # Correctif 3.5.0.19 (1er décembre 2026)
 * Ajout de vingt-cinq illustrations de scène dans [Arc B : Bienvenue en Barovie](../Act%20I%20-%20Into%20the%20Mists/Arc%20B%20-%20Welcome%20to%20Barovia.md), des portes de Barovie à la crypte de l’église.
