@@ -24,6 +24,9 @@ Cette scène se déroule comme indiqué dans <span class="citation">Vieille rout
 Cette scène se déroule comme indiqué dans <span class="citation">Portes de Barovie (p. 34)</span>.
 
 Le trajet entre les portes de Barovie et les [B3. Bois de Svalich](#en-b3-svalich-woods) mesure 400 m et dure cinq minutes.
+
+![[Arc_B_d297876b01924e4c8778059778138290.webp]]
+
 <a id="en-b3-svalich-woods" data-traduction="ancre"></a>
 # B3. Bois de Svalich
 <span class="citation"><em>Cette scène se déroule au chapitre 2 : zone C.</em></span>
@@ -51,6 +54,8 @@ La main de <a href="../Appendices/Non-Player%20Characters.md#pnj-dalvan-olensky"
 
 Si les joueurs suivent le sentier dans la direction de la flèche, ils atteignent bientôt un deuxième arbre portant treize autres encoches et une flèche indiquant la suite du sentier. À cet endroit, le cadavre d'un **cheval** gît au bord du chemin, dans un état de décomposition semblable à celui de <a href="../Appendices/Non-Player%20Characters.md#pnj-dalvan-olensky">Dalvan</a>.
 
+![[Arc_B-Welcome_to_Barovia_7725318a.webp]]
+
 Si les joueurs continuent de suivre le sentier dans la direction des flèches, ils atteignent un troisième arbre portant treize autres encoches et une flèche indiquant la suite du sentier, qui disparaît dans un mur de brouillard impénétrable.
 
 Ce brouillard fait partie des Brumes qui encerclent et emprisonnent la Barovie. Si les joueurs ont emporté la boussole de <a href="../Appendices/Non-Player%20Characters.md#pnj-dalvan-olensky">Dalvan</a>, son aiguille tourne maintenant follement en rond.
@@ -64,6 +69,8 @@ En sortant du brouillard, les joueurs aperçoivent un quatrième arbre portant t
 <p>« LE CAVALIER CHEVAUCHE. » </p>
 <p>« LA VOYANTE A DIT VRAI. »</p>
 </div>
+
+![[Arc_B_472dd26e6a924fc4b8b8caa8bc811075.webp]]
 
 Si les joueurs suivent le sentier dans la direction de la flèche, ils constatent qu'il traverse la route de Svalich avant de revenir au cadavre de <a href="../Appendices/Non-Player%20Characters.md#pnj-dalvan-olensky">Dalvan</a>.
 
@@ -79,6 +86,8 @@ Si les joueurs s'éloignent ensuite du cadavre de <a href="../Appendices/Non-Pla
 
 Les joueurs sortent des bois de Svalich après avoir parcouru 2 km en vingt minutes depuis le cadavre de <a href="../Appendices/Non-Player%20Characters.md#pnj-dalvan-olensky">Dalvan</a>. À leur arrivée, lisez :
 
+![[Arc_B-Welcome_to_Barovia_48e6360e_2.webp]]
+
 <div class="description">
 <p>Les bois obscurs s'écartent pour révéler une vallée morne et brumeuse, parsemée d'épais bancs de brouillard. </p>
 <p>Des nuages d'orage mouvants jettent un voile gris sur les terres en contrebas. Aucun soleil ne perce cette lumière froide et blafarde. Des arbres à feuilles persistantes couvrent les flancs des montagnes qui enserrent la vallée. Au nord se dresse un mont rocailleux ponctué de bosquets ; au sud, un sommet enneigé aux pentes escarpées domine impérieusement le paysage.</p>
@@ -87,6 +96,7 @@ Les joueurs sortent des bois de Svalich après avoir parcouru 2 km en vingt minu
 </div>
 
 Le trajet jusqu'aux abords du village mesure 3 km et dure quarante minutes.
+
 <a id="en-b5-the-village-of-barovia" data-traduction="ancre"></a>
 # B5. Le village de Barovie
 
@@ -102,8 +112,8 @@ Cette scène se déroule pour l'essentiel comme indiqué dans <span class="citat
 <p>Les hautes silhouettes des maisons émergent du brouillard dense qui s'accroche au sol. Des individus armés d'arbalètes patrouillent sur les vieux toits, tandis qu'une demi-douzaine de villageois à l'air hanté réparent une barricade de 9 m de long qui barre la rue principale. Un homme grand et large d'épaules, aux cheveux blonds mi-longs et à la mâchoire sculptée, dirige les travaux. Il porte une vieille <a href="https://www.aidedd.org/regles/equipement/armes/">épée longue</a> à la hanche et un <a href="https://www.aidedd.org/regles/equipement/armures/">clibanion</a> par-dessus un manteau à col. Un <a href="https://www.aidedd.org/dnd/monstres.php?vf=corbeau">corbeau</a> <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-dnd-raven-monstre"><sup>fiche</sup></a> aux extrémités des ailes bleues est perché sur un toit voisin et observe la scène avec un intérêt manifeste.</p>
 </div>
 
-![[Ismark.webp]]
-<span class="credit">« <a href="../Appendices/Non-Player%20Characters.md#en-ismark-kolyanovich">Ismark Kolyanovich</a> », par Caleb Cleveland. Soutenez-le sur <a href="https://patreon.com/calebisdrawing/">Patreon !</a></span>
+![[Arc_B_66c31359fbb2483a9b50c699e98819fa.webp]]
+
 L'homme est <a href="../Appendices/Non-Player%20Characters.md#en-ismark-kolyanovich">Ismark Kolyanovich</a>, décrit pour l'essentiel dans <span class="citation">E2. Taverne du Sang de la Vigne (p. 43)</span>. Le <a href="https://www.aidedd.org/dnd/monstres.php?vf=corbeau">corbeau</a> est <a href="../Appendices/Non-Player%20Characters.md#en-muriel-vinshaw">Muriel</a>, une **<a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-campagne-wereraven">corbeau-garou</a>** dissimulée sous cette apparence, membre des [Gardiens de la Plume](../Chapter%202%20-%20The%20Land%20of%20Barovia/Lore%20of%20Barovia.md#en-keepers-of-the-feather). Deux **<a href="https://www.aidedd.org/dnd/monstres.php?vf=eclaireur">éclaireurs</a> <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-dnd-scout-monstre"><sup>fiche</sup></a>**, <a href="../Appendices/Non-Player%20Characters.md#pnj-kereza">Kereza</a> et <a href="../Appendices/Non-Player%20Characters.md#pnj-korga">Korga</a>, montent la garde sur les toits voisins, armés d'<a href="https://www.aidedd.org/regles/equipement/armes/">arbalètes légères</a> (+4 au toucher, portée 24/96 m, une cible, *Touché :* 6 (1d8 + 2) dégâts perforants), tandis que six **<a href="https://www.aidedd.org/dnd/monstres.php?vf=roturier">roturiers</a> <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-dnd-commoner-monstre"><sup>fiche</sup></a>** baroviens réparent la barricade.
 
 > [!profile]+ **Profil : <a href="../Appendices/Non-Player%20Characters.md#en-ismark-kolyanovich">Ismark Kolyanovich</a>**
@@ -132,6 +142,8 @@ L'homme est <a href="../Appendices/Non-Player%20Characters.md#en-ismark-kolyanov
 
 <a href="../Appendices/Non-Player%20Characters.md#pnj-kereza">Kereza</a> se méfie des joueurs, qu'elle croit être des <a href="https://www.aidedd.org/dnd/monstres.php?vf=vampire">vampires</a> <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-dnd-vampire-monstre"><sup>fiche</sup></a>, des <a href="https://www.aidedd.org/dnd/monstres.php?vf=zombi">zombis</a> <a href="../Appendices/Bestiary.md#en-zombie"><sup>fiche</sup></a> ou des <a href="https://www.aidedd.org/dnd/monstres.php?vf=goule">goules</a> <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-dnd-ghoul-monstre"><sup>fiche</sup></a> déguisés. Quelle que soit leur réponse, <a href="../Appendices/Non-Player%20Characters.md#en-ismark-kolyanovich">Ismark</a> intervient, reproche doucement sa paranoïa à <a href="../Appendices/Non-Player%20Characters.md#pnj-kereza">Kereza</a> et rassure les autres <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-barovians">Baroviens</a> avec bonne humeur : les joueurs sont manifestement vivants, « tout comme nous ».
 
+![[Arc_B_61db86ab13c5421096d00a63a3128bfa.webp]]
+
 <a href="../Appendices/Non-Player%20Characters.md#en-ismark-kolyanovich">Ismark</a> invite alors aimablement les joueurs à franchir une section amovible de la barricade et leur souhaite la bienvenue. Il avoue toutefois craindre qu'ils soient arrivés à un mauvais moment : une horde de morts-vivants assiège le village depuis plusieurs nuits.
 
 Après s'être assuré que la barricade est presque réparée, <a href="../Appendices/Non-Player%20Characters.md#en-ismark-kolyanovich">Ismark</a> invite les joueurs à le rejoindre à la taverne du Sang de la Vigne, au centre du village, pour poursuivre leur conversation autour d'un verre. (« Nous avons au moins trois heures avant le crépuscule, dit-il en scrutant le ciel gris. Cela devrait nous laisser assez de temps avant le retour des morts. »)
@@ -149,6 +161,8 @@ Si les joueurs acceptent, <a href="../Appendices/Non-Player%20Characters.md#en-m
 ## B5b. La place du village
 Pendant que les joueurs et <a href="../Appendices/Non-Player%20Characters.md#en-ismark-kolyanovich">Ismark</a> traversent les rues, lisez :
 
+![[Ismark the Great.webp]]
+
 <div class="description">
 <p>Des villageois hagards aux yeux hantés vous regardent passer. Leurs vêtements sont tachés de boue sombre ou de sang, et leurs mains ne s'éloignent jamais d'un arc, d'une hache ou d'une fourche. <a href="../Appendices/Non-Player%20Characters.md#en-ismark-kolyanovich">Ismark</a> salue chacun par son nom. Plusieurs l'abordent et lui parlent à voix basse avant de disparaître de nouveau dans les maisons gémissantes ou les ruelles lugubres qui vous entourent.</p>
 <p><a href="../Appendices/Non-Player%20Characters.md#en-ismark-kolyanovich">Ismark</a> vous fait franchir une seconde barricade, plus imposante, gardée par des villageois au visage sombre, armés de <a href="https://www.aidedd.org/regles/equipement/armes/">gourdins</a> et de <a href="https://www.aidedd.org/regles/equipement/armes/">lances</a>. Au-delà, une vieille statue de pierre ébréchée occupe le centre d'une petite place. Elle représente un homme en armure de cuir tenant une épée. Plus d'une douzaine de <a href="https://www.aidedd.org/regles/equipement/materiel/">tentes</a> de fortune et de feux de camp l'entourent et accueillent une foule de villageois épuisés, jeunes, âgés ou malades.</p>
@@ -157,8 +171,6 @@ Pendant que les joueurs et <a href="../Appendices/Non-Player%20Characters.md#en-
 Ajoutez la description extérieure de la taverne du Sang de la Vigne donnée dans <span class="citation">E2. Taverne du Sang de la Vigne (p. 43)</span>.
 
 Les <a href="https://www.aidedd.org/regles/equipement/materiel/">tentes</a> abritent les personnes âgées, les malades et les enfants du village, rassemblés ici dans un dernier bastion. Au pied de la statue, une plaque usée par les intempéries porte l'inscription : « <a href="../Appendices/Non-Player%20Characters.md#pnj-ismark-le-grand">ISMARK ANTONOVICH</a> LE GRAND. Bourgmestre de Barovie. Fléau des <a href="https://www.aidedd.org/dnd/monstres.php?vf=vampire">vampires</a> <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-dnd-vampire-monstre"><sup>fiche</sup></a>. 618–662 C.B. » (« C.B. » signifie « calendrier barovien ».)
-![[Ismark the Great.webp]]
-<span class="credit">« <a href="../Appendices/Non-Player%20Characters.md#pnj-ismark-le-grand">Ismark le Grand</a> », par Caleb Cleveland. Soutenez-le sur <a href="https://patreon.com/calebisdrawing/">Patreon !</a></span>
 Si les joueurs interrogent <a href="../Appendices/Non-Player%20Characters.md#en-ismark-kolyanovich">Ismark</a> sur la statue, il peut leur fournir les renseignements suivants :
 
 * De son vivant, <a href="../Appendices/Non-Player%20Characters.md#pnj-ismark-le-grand">Ismark Antonovich</a>, aussi appelé <a href="../Appendices/Non-Player%20Characters.md#pnj-ismark-le-grand">Ismark le Grand</a>, était un puissant guerrier et le bourgmestre du village de Barovie. Dans la force de l'âge, il combattit des dizaines de <a href="https://www.aidedd.org/dnd/monstres.php?vf=vampire">vampires</a> et d'autres morts-vivants laissés derrière lui par <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-strahd-von-zarovich">Strahd</a> lorsque celui-ci se retira de la vie publique. Il mourut à 44 ans en défendant des trappeurs contre l'attaque d'un <a href="https://www.aidedd.org/dnd/monstres.php?vf=loup-sanguinaire">loup sanguinaire</a> <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-dnd-dire-wolf-monstre"><sup>fiche</sup></a>. La statue fut érigée en son honneur.
@@ -188,7 +200,6 @@ Peu après qu'<a href="../Appendices/Non-Player%20Characters.md#en-ismark-kolyan
 </div>
 
 ![[Bildrath_transparent.webp]]
-<span class="credit">« <a href="../Appendices/Non-Player%20Characters.md#pnj-bildrath-cantemir">Bildrath</a> », par Caleb Cleveland. Soutenez-le sur <a href="https://patreon.com/calebisdrawing/">Patreon !</a></span>
 
 L'homme est <a href="../Appendices/Non-Player%20Characters.md#pnj-bildrath-cantemir">Bildrath Cantemir</a>, propriétaire du <span class="citation">Bazar de <a href="../Appendices/Non-Player%20Characters.md#pnj-bildrath-cantemir">Bildrath</a> (p. 43)</span>. Si des joueurs semblent vouloir poursuivre la conversation, il les invite à sa table pour « entendre la véritable histoire de cette terre maudite ». « Le vin, c'est de la merde, grogne-t-il en poussant un pichet sur la table, mais tout le reste aussi. »
 
@@ -211,6 +222,8 @@ Lorsque les conversations des joueurs avec [Ismark](../Appendices/Non-Player%20C
 <p>La porte de la taverne s'ouvre de nouveau et une femme entre, enveloppée d'une cape déchirée et élimée. Ses cheveux, attachés en deux boucles tombant autour de son cou, sont négligés et emmêlés. Ses grands yeux parcourent la salle avec une agitation craintive.</p>
 <p>Son regard s'arrête sur <a href="../Appendices/Non-Player%20Characters.md#en-ismark-kolyanovich">Ismark</a>, et elle s'avance d'un pas mal assuré. Lorsqu'elle entre dans la lumière, vous découvrez son visage pâle, ses yeux rougis et les traces de larmes séchées sur ses joues. Sa voix n'est qu'un murmure rauque et obsédant : « Maître Kolyanovich, pardonnez-moi de vous interrompre, vous et vos invités. Mais je n'ai pas vu <a href="../Appendices/Non-Player%20Characters.md#en-gertruda">Gertruda</a> depuis hier soir, et <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-nori">Nori</a> n'est plus à l'écurie. Je crois qu'elle est partie pour Vallaki… seule. »</p>
 </div>
+
+![[Arc_B_c3deeeb53914434b8e8fb519a9217c65.webp]]
 
 La taverne se tait aussitôt, et les yeux d'<a href="../Appendices/Non-Player%20Characters.md#en-ismark-kolyanovich">Ismark</a> se plissent d'inquiétude. Il témoigne sa compassion à <a href="../Appendices/Non-Player%20Characters.md#pnj-mary-la-folle">Mary</a> et promet d'organiser une équipe de recherche. « Si elle n'a pas atteint Vallaki, nous la trouverons et nous la ramènerons saine et sauve. »
 
@@ -269,9 +282,6 @@ Ce lieu correspond pour l'essentiel à <span class="citation">Demeure du bourgme
 
 La femme brune est <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-alenka">Alenka</a> Konstantinova, une **roturière** barovienne d'âge mûr. L'homme âgé est le bourgmestre <a href="../Appendices/Non-Player%20Characters.md#pnj-kolyan-indirovich">Kolyan Indirovich</a>, un **<a href="https://www.aidedd.org/dnd/monstres.php?vf=veteran">vétéran</a> <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-dnd-veteran-monstre"><sup>fiche</sup></a>** ayant quatre niveaux d'épuisement. La jeune femme rousse est <a href="../Appendices/Non-Player%20Characters.md#en-ireena-kolyana">Ireena Kolyana</a>, décrite pour l'essentiel dans <span class="citation">Interpréter <a href="../Appendices/Non-Player%20Characters.md#en-ireena-kolyana">Ireena</a> (p. 45)</span>.
 
-![[Ireena.webp]]
-<span class="credit">« <a href="../Appendices/Non-Player%20Characters.md#en-ireena-kolyana">Ireena Kolyana</a> », par Caleb Cleveland. Soutenez-le sur <a href="https://patreon.com/calebisdrawing/">Patreon !</a></span>
-
 > [!profile]+ **Profil : <a href="../Appendices/Non-Player%20Characters.md#en-ireena-kolyana">Ireena Kolyana</a>**
 >
 > **Interprétation**
@@ -314,7 +324,7 @@ La femme brune est <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3
 
 Poussés au désespoir par les attaques de <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-strahd-von-zarovich">Strahd</a>, <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-alenka">Alenka</a> et les villageois pensent qu'un sacrifice ou une offrande apaisera le <a href="https://www.aidedd.org/dnd/monstres.php?vf=vampire">vampire</a> <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-dnd-vampire-monstre"><sup>fiche</sup></a> et calmera sa colère. Si les joueurs n'interviennent pas, la conversation suivante a lieu :
 
-* <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-alenka">Alenka</a> affirme froidement à <a href="../Appendices/Non-Player%20Characters.md#pnj-kolyan-indirovich">Kolyan</a> qu'offrir un sacrifice au <a href="https://www.aidedd.org/dnd/monstres.php?vf=vampire">vampire</a> n'est pas de la folie, mais du « bon sens ». « Les légendes disent que le Djavo <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-strahd-von-zarovich">Strahd</a> aime s'en prendre aux femmes rousses, déclare-t-elle. Si son sang peut nous gagner ses faveurs, comment agir autrement ? »
+* <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-alenka">Alenka</a> affirme froidement à <a href="../Appendices/Non-Player%20Characters.md#pnj-kolyan-indirovich">Kolyan</a> qu'offrir un sacrifice au <a href="https://www.aidedd.org/dnd/monstres.php?vf=vampire">vampire</a> n'est pas de la folie, mais du « bon sens ». « Les légendes disent que le Djavo <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-strahd-von-zarovich">Strahd</a> **aime s'en prendre aux femmes rousses**, déclare-t-elle. Si son sang peut nous gagner ses faveurs, comment agir autrement ? »
 * <a href="../Appendices/Non-Player%20Characters.md#pnj-kolyan-indirovich">Kolyan</a> lui répond qu'elle est une « idiote » si elle croit qu'abandonner <a href="../Appendices/Non-Player%20Characters.md#en-ireena-kolyana">Ireena</a>, ou qui que ce soit, apaisera le Djavo du château Ravenloft. « Tu cherches des réponses dans un monde qui n'en offre aucune, tonne-t-il. Et nous sommes <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-barovians">Baroviens</a>. Nous ne nous retournons pas contre les nôtres. »
 * <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-alenka">Alenka</a> rétorque qu'<a href="../Appendices/Non-Player%20Characters.md#en-ireena-kolyana">Ireena</a> n'est pas une véritable Barovienne : <a href="../Appendices/Non-Player%20Characters.md#pnj-kolyan-indirovich">Kolyan</a> l'a trouvée enfant, errant dans les bois près du piton de Ravenloft. (<a href="../Appendices/Non-Player%20Characters.md#en-ireena-kolyana">Ireena</a> et <a href="../Appendices/Non-Player%20Characters.md#pnj-kolyan-indirovich">Kolyan</a> le savent déjà et ne sont pas surpris.) « Elle n'est pas des nôtres, tranche <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-alenka">Alenka</a>, et si tu la choisis à notre place, toi non plus. »
 * Deux compagnons d'<a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-alenka">Alenka</a> s'approchent de la demeure en brandissant leurs armes. « Comment osez-vous ! » s'étrangle <a href="../Appendices/Non-Player%20Characters.md#pnj-kolyan-indirovich">Kolyan</a>. Il avance d'un pas et manque de s'effondrer à cause de ses blessures. <a href="../Appendices/Non-Player%20Characters.md#en-ireena-kolyana">Ireena</a> le rattrape et ordonne aux villageois de « ne pas toucher à son père ».
@@ -324,6 +334,8 @@ Si les joueurs sont toujours présents sans être intervenus, <a href="../Append
 ![[Arc_B-Welcome_to_Barovia_89904a9a.webp]]
 
 S'ils interviennent, <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-alenka">Alenka</a>, <a href="../Appendices/Non-Player%20Characters.md#pnj-kolyan-indirovich">Kolyan</a> et <a href="../Appendices/Non-Player%20Characters.md#en-ireena-kolyana">Ireena</a> les accueillent avec surprise, sans les reconnaître. <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-alenka">Alenka</a> soupçonne toutefois qu'ils sont des espions du « Djavo <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-strahd-von-zarovich">Strahd</a> ». (Le nom d'<a href="../Appendices/Non-Player%20Characters.md#en-ismark-kolyanovich">Ismark</a> rassure <a href="../Appendices/Non-Player%20Characters.md#en-ireena-kolyana">Ireena</a> et <a href="../Appendices/Non-Player%20Characters.md#pnj-kolyan-indirovich">Kolyan</a>, mais <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-alenka">Alenka</a> crache au sol et maudit à mi-voix « <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-ismark-the-lesser">Ismark le Petit</a> ».)
+
+![[Arc_B_e2399a1785f44701bb8c9b7307d14605_BattleMap_33x24.webp]]
 
 Les joueurs peuvent disperser la foule en présentant un argument raisonnable et en réussissant un test de Charisme (Persuasion) DD 10, avec avantage s'ils s'enquièrent des proches disparus d'<a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-alenka">Alenka</a> et lui témoignent de la compassion. Ils peuvent aussi brandir leurs armes ou leur magie et réussir un test de Charisme (Intimidation) DD 10, avec avantage s'ils évoquent leurs récents combats dans la Maison de la Mort.
 
@@ -351,6 +363,8 @@ Le repas mijote déjà dans une marmite au-dessus du foyer de la cuisine : un ra
 
 Pendant le repas, <a href="../Appendices/Non-Player%20Characters.md#pnj-kolyan-indirovich">Kolyan</a> et <a href="../Appendices/Non-Player%20Characters.md#en-ireena-kolyana">Ireena</a> interrogent les joueurs sur leurs centres d'intérêt et leur vie hors de Barovie. <a href="../Appendices/Non-Player%20Characters.md#en-ireena-kolyana">Ireena</a> est particulièrement fascinée par les récits du monde au-delà des brumes.
 
+![[Arc_B_5b2da3ece4df42a292d9b473183ba13f.webp]]
+
 Si les joueurs veulent acheter du matériel, <a href="../Appendices/Non-Player%20Characters.md#en-ireena-kolyana">Ireena</a> leur indique le bazar de <a href="../Appendices/Non-Player%20Characters.md#pnj-bildrath-cantemir">Bildrath</a>, en leur conseillant de ne pas mentionner <a href="../Appendices/Non-Player%20Characters.md#en-ismark-kolyanovich">Ismark</a>. S'ils demandent pourquoi on le surnomme « le Petit », <a href="../Appendices/Non-Player%20Characters.md#en-ireena-kolyana">Ireena</a> et <a href="../Appendices/Non-Player%20Characters.md#pnj-kolyan-indirovich">Kolyan</a> grimacent et peuvent expliquer ceci :
 
 * Lorsque le serviteur elfe du crépuscule de <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-strahd-von-zarovich">Strahd</a>, un homme à l'air cruel nommé <a href="../Appendices/Non-Player%20Characters.md#en-rahadin">Rahadin</a>, a apporté son avertissement il y a trois mois, de nombreux <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-barovians">Baroviens</a> s'apprêtaient à partir pour Vallaki.
@@ -371,6 +385,8 @@ Pendant le déjeuner, <a href="../Appendices/Non-Player%20Characters.md#pnj-koly
 <p>Le bourgmestre désigne d'un signe de tête un parchemin posé sur un secrétaire. Vous y distinguez un dessin sommaire des environs du village : de fins traits figurent la vieille route de Svalich et la rivière Ivlis au sud-ouest, et des formes plus sombres représentent les bois de Svalich au nord, à l'ouest et au sud.</p>
 <p>« Chaque nuit, dit-il d'une voix profonde, des dizaines de morts-vivants assiègent nos défenses, tuant certains d'entre nous et en blessant bien davantage. Mais ils n'attaquent pas tous à la fois. Ils arrivent par groupes, chaque vague frappant séparément, presque au hasard tout au long de la nuit. Qu'en pensez-vous ? »</p>
 </div>
+
+![[Arc_B_d3e5f01050f048c59af3ce2930ab9e4b.webp]]
 
 Une fois que les joueurs ont discuté et répondu, lisez :
 
@@ -484,8 +500,6 @@ Si des joueurs ont été aimables avec lui à la taverne ou au bazar, <a href=".
 >
 > Des plateformes de bois réparties sur le côté ouest permettent aux défenseurs de regarder par-dessus et d'attaquer les ennemis qui approchent. La barricade leur confère un abri total, ou un abri important s'ils se tiennent sur une plateforme.
 
-![[Eastern-Barricades_BattleMap_34x21.webp]]
-<span class="credit">« La barricade orientale », par DM Andy Maps. Versions en haute résolution disponibles <a href="https://ko-fi.com/s/ef507db2df">ici !</a></span>
 <a id="en-the-siege" data-traduction="ancre"></a>
 ### Le siège
 Le crépuscule tombe peu après la fin des préparatifs. Lisez :
@@ -533,11 +547,15 @@ S'il est présent, <a href="../Appendices/Non-Player%20Characters.md#pnj-bildrat
 > | 4 | Réduisez à cinq le nombre de <a href="https://www.aidedd.org/dnd/monstres.php?vf=zombi">zombis</a> de la première vague et à un celui de la deuxième vague. Remplacez le <a href="https://www.aidedd.org/dnd/monstres.php?vf=necrophage">nécrophage</a> de la troisième vague par trois <a href="https://www.aidedd.org/dnd/monstres.php?vf=zombi">zombis</a>. |
 > | 6 | Augmentez à sept le nombre de <a href="https://www.aidedd.org/dnd/monstres.php?vf=zombi">zombis</a> de la première vague et à trois celui de la deuxième vague. Ajoutez un <a href="https://www.aidedd.org/dnd/monstres.php?vf=zombi">zombi</a> à la troisième vague. |
 
+![[Eastern-Barricades_BattleMap_34x21.webp]]
+
 ***La première vague.*** Peu après la tombée de la nuit, six **<a href="https://www.aidedd.org/dnd/monstres.php?vf=zombi">zombis</a>** surgissent de l'obscurité et approchent de la barricade. Lisez :
 
 <div class="description">
 <p>Six silhouettes avancent en titubant vers la barricade, le blanc de leurs yeux luisant à la lumière des <a href="https://www.aidedd.org/regles/equipement/materiel/">torches</a>. Leurs gémissements graves et gutturaux résonnent dans la nuit, leurs bras pourrissants tendus vers vous.</p>
 </div>
+
+![[Arc_B_813182de90e547b18141c5be546a4dce.webp]]
 
 Au combat, les <a href="https://www.aidedd.org/dnd/monstres.php?vf=zombi">zombis</a> concentrent leurs efforts sur la barricade, tentant de l'abattre avec leurs attaques de **Coup**. Dès qu'ils y ouvrent une brèche, ils essaient de s'y engouffrer en attaquant les défenseurs sur leur chemin.
 
@@ -557,6 +575,8 @@ Les <a href="https://www.aidedd.org/dnd/monstres.php?vf=zombi">zombis</a> tenten
 <p>Un mort-vivant solitaire sort lentement de l'obscurité, ses yeux blancs fixant sans expression l'espace au-delà des <a href="https://www.aidedd.org/regles/equipement/materiel/">torches</a> vacillantes. Sa chair pourrissante est pourtant lisse, d'un blanc maladif, et sa peau parcourue de veines cramoisies saillantes. Un léger nuage de brume rougeâtre s'écoule continuellement de sa bouche sur la terre ensanglantée avant de se dissiper.</p>
 </div>
 
+![[Arc_B_c7590ecd33fe400394a313abc30f3745.webp]]
+
 > [!info]+ **Le propagateur de peste**
 > Augmentez les points de vie du **propagateur de peste** à 130, réduisez les dégâts nécrotiques de son ***Coup*** à 5 (1d8), et ceux de son ***Miasme virulent*** à 7 (2d6) dégâts de poison par créature.
 >
@@ -575,6 +595,8 @@ Peu après la défaite de la dernière vague, la **<a href="../Appendices/Index%
 <p>Une petite silhouette sombre plonge du ciel et prend les contours d'un <a href="https://www.aidedd.org/dnd/monstres.php?vf=corbeau">corbeau</a> familier, les extrémités bleues de ses ailes brillant à la lumière des <a href="https://www.aidedd.org/regles/equipement/materiel/">torches</a>. Ses yeux sont écarquillés de panique, et son bec grand ouvert laisse échapper une succession de cris pressants et désespérés.</p>
 </div>
 
+![[Arc_B_c81d34c99e85497c9c8b0149fb6ce178.webp]]
+
 Incapable de parler sous forme de <a href="https://www.aidedd.org/dnd/monstres.php?vf=corbeau">corbeau</a>, <a href="../Appendices/Non-Player%20Characters.md#en-muriel-vinshaw">Muriel</a> tente de faire comprendre aux joueurs que la barricade occidentale est tombée, en tirant leurs cheveux et leurs vêtements vers la place du village. S'ils ne la suivent pas aussitôt, lisez :
 
 <div class="description">
@@ -591,9 +613,10 @@ Si les joueurs la suivent, <a href="../Appendices/Non-Player%20Characters.md#en-
 <p>Les <a href="https://www.aidedd.org/regles/equipement/materiel/">torches</a> à l'ouest se sont éteintes ; les défenseurs de ce côté du village ont fui ou péri. Un seul homme tient encore debout : <a href="../Appendices/Non-Player%20Characters.md#en-ismark-kolyanovich">Ismark</a>, les vêtements déchirés et ensanglantés, une <a href="https://www.aidedd.org/regles/equipement/armes/">épée longue</a> dans la main gauche et une <a href="https://www.aidedd.org/regles/equipement/armes/">épée courte</a> dans la droite. À 6 m de lui se tient un <a href="https://www.aidedd.org/dnd/monstres.php?vf=zombi">zombi</a> <a href="../Appendices/Bestiary.md#en-zombie"><sup>fiche</sup></a> à la peau pâle, dont la chair lisse et maladivement blanche est gonflée de veines cramoisies. Ses yeux fixent sans expression les <a href="https://www.aidedd.org/regles/equipement/materiel/">tentes</a> de la place, derrière <a href="../Appendices/Non-Player%20Characters.md#en-ismark-kolyanovich">Ismark</a>. Une brume rougeâtre s'écoule doucement de sa bouche béante tandis qu'il avance d'un pas chancelant.</p>
 </div>
 
+![[Arc_B_8fb7b757b2a941dd95768c3fbd7824e5.webp]]
+
 ![[Town-Square_4k_NoGrid_30x20_136PPI_Gloom_Fog_BattleMap_30x20.jpg]]
 
-<span class="credit">« Place du village de Barovie », par DM Andy Maps. Versions en haute résolution disponibles <a href="https://ko-fi.com/s/05afd01fa8/">ici !</a></span>
 
 
 <a href="../Appendices/Non-Player%20Characters.md#en-ismark-kolyanovich">Ismark</a>, qui utilise les caractéristiques d'un **<a href="https://www.aidedd.org/dnd/monstres.php?vf=veteran">vétéran</a> <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-dnd-veteran-monstre"><sup>fiche</sup></a>** et n'a plus que 40 points de vie, accueille volontiers toute aide contre le propagateur de peste. S'il tombe à 30 points de vie ou moins, il lui barre directement le chemin et effectue l'action Esquiver à chacun de ses tours, espérant le retarder assez longtemps pour que les joueurs le vainquent.
@@ -813,6 +836,8 @@ Si les joueurs suivent <a href="../Appendices/Non-Player%20Characters.md#en-isma
 
 À cette vue, <a href="../Appendices/Non-Player%20Characters.md#en-ismark-kolyanovich">Ismark</a> pousse un cri d'angoisse étranglé et s'agenouille aussitôt pour prendre la tête de son père entre ses mains.
 
+![[Arc_B_43dce1f7a9554ff7bb4435cd0de207d6.webp]]
+
 <a href="../Appendices/Non-Player%20Characters.md#pnj-kolyan-indirovich">Kolyan</a> est manifestement mort. Un joueur qui examine <a href="../Appendices/Non-Player%20Characters.md#en-ireena-kolyana">Ireena</a> et vérifie sa respiration ou son pouls la trouve vivante, mais pâle et affaiblie, avec deux perforations sanglantes dans la chair de son cou.
 
 Peu après l'arrivée des joueurs, <a href="../Appendices/Non-Player%20Characters.md#en-ireena-kolyana">Ireena</a> se réveille et pousse un cri de désespoir en découvrant le cadavre de son père. Si on l'interroge, elle peut raconter ceci, tout en reconnaissant que ses souvenirs sont flous :
@@ -875,6 +900,8 @@ Il explique son souhait de l'envoyer à Vallaki, comme indiqué dans <span class
 
 Si les joueurs acceptent, celui dont la Sagesse (Perception) passive est la plus élevée remarque un **<a href="https://www.aidedd.org/dnd/monstres.php?vf=rat">rat</a>**, un espion de <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-strahd-von-zarovich">Strahd</a>, qui les observe sous un meuble voisin avec un intérêt intense, malveillant et intelligent. Dès qu'il est repéré, le <a href="https://www.aidedd.org/dnd/monstres.php?vf=rat">rat</a> file vers la cuisine pour s'échapper.
 
+![[Arc_B_b5385732138542ecbc5771fa58d12b9b.webp]]
+
 Les joueurs ont un round pour tuer le <a href="https://www.aidedd.org/dnd/monstres.php?vf=rat">rat</a> pendant qu'il court vers un grand trou dans le mur de la cuisine. S'ils échouent, <a href="../Appendices/Non-Player%20Characters.md#en-ireena-kolyana">Ireena</a>, qui reconnaît un espion de <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-strahd-von-zarovich">Strahd</a>, l'embroche de sa <a href="https://www.aidedd.org/regles/equipement/armes/">rapière</a> avant qu'il ne puisse fuir.
 
 ***Porter le cercueil.*** Après ses deux premières demandes, <a href="../Appendices/Non-Player%20Characters.md#en-ismark-kolyanovich">Ismark</a> prie les joueurs de l'aider, avec <a href="../Appendices/Non-Player%20Characters.md#en-ireena-kolyana">Ireena</a>, à porter le cercueil de <a href="../Appendices/Non-Player%20Characters.md#pnj-kolyan-indirovich">Kolyan</a> à l'église. S'ils acceptent, le frère et la sœur les accompagnent.
@@ -894,6 +921,8 @@ Si <a href="../Appendices/Non-Player%20Characters.md#pnj-bildrath-cantemir">Bild
 <div class="description">
 <p>Les vêtements de <a href="../Appendices/Non-Player%20Characters.md#en-parriwimple">Parriwimple</a> sont encore froissés et tachés de sang ; ses joues, rouges et marbrées.</p>
 </div>
+
+![[Arc_B_2f744da8e25043d3bf398b4129a0899d.webp]]
 
 <a href="../Appendices/Non-Player%20Characters.md#en-parriwimple">Parriwimple</a> se promène (« Ça m'aide à réfléchir », marmonne-t-il si on lui demande). Il peut fournir les renseignements suivants :
 
@@ -917,6 +946,8 @@ Ce lieu correspond pour l'essentiel à <span class="citation">Église (p. 45)</s
 <div class="description">
 <p>La prière murmurée s'interrompt, puis la silhouette agenouillée derrière l'autel fait entendre une voix rauque et lasse : « Je ne peux vous accorder la bénédiction que vous cherchez. Partez et laissez ce lieu maudit en paix. »</p>
 </div>
+
+![[Arc_B_ef71bd50bdd543dda35dabafc77c3fd0.webp]]
 
 > [!lore]+ **Histoire récente de l'église**
 >
@@ -991,9 +1022,7 @@ La crypte correspond pour l'essentiel à <span class="citation">E5g. Crypte (p. 
 </div>
 <br>
 
-![[Doru.webp]]
-<span class="credit">« <a href="../Appendices/Non-Player%20Characters.md#en-doru">Doru</a> », par Caleb Cleveland. Soutenez-le sur <a href="https://patreon.com/calebisdrawing/">Patreon !</a></span>
-
+![[Arc_B-Welcome_to_Barovia_57ce4c3f.webp]]
 
 > [!profile]+ **Profil : <a href="../Appendices/Non-Player%20Characters.md#en-doru">Doru</a>**
 >
@@ -1022,6 +1051,8 @@ La crypte correspond pour l'essentiel à <span class="citation">E5g. Crypte (p. 
 > Par exemple, si les joueurs provoquent <a href="../Appendices/Non-Player%20Characters.md#en-doru">Doru</a> deux fois sans aucune bonté ni encouragement, le premier dé doit afficher trois. Si le second donne un ou deux, <a href="../Appendices/Non-Player%20Characters.md#en-doru">Doru</a> attaque.
 
 La demande de <a href="../Appendices/Non-Player%20Characters.md#en-doru">Doru</a> est simple : pour se prouver qu'il peut maîtriser ses pulsions, il veut être exposé à l'odeur du sang frais. S'il résiste à l'envie d'attaquer pendant une minute entière, il veut que les joueurs disent au <a href="../Appendices/Non-Player%20Characters.md#en-father-donavich">père Donavich</a> que son fils est toujours vivant. S'il échoue, il veut qu'ils le tuent. Dans les deux cas, il les laissera prendre le symbole sacré une fois l'expérience terminée.
+
+![[Arc_B_467cd82add214eaebe7b00fc65773f4c_BattleMap_21x17.webp]]
 
 > [!abstract] **Les joueurs attaquent**
 > <a href="../Appendices/Non-Player%20Characters.md#en-doru">Doru</a> ne se défend pas s'il est attaqué. Il se roule plutôt en boule au fond de la pièce et supplie les joueurs de lui donner une chance, une seule, de faire ses preuves. S'ils refusent, il gémit en mourant, appelant son père à le sauver ; ses supplications ne sont pourtant ni entendues ni écoutées.
@@ -1056,6 +1087,8 @@ Si les joueurs acceptent de l'exposer au sang frais, <a href="../Appendices/Non-
 <p>« Dans la lumière de l'amour du <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-morninglord">Seigneur de l'Aube</a>, répète-t-il, haletant. Dans la lumière de l'amour du <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-morninglord">Seigneur de l'Aube</a>. <a href="../Appendices/Non-Player%20Characters.md#en-gertruda">Gertruda</a>. <a href="../Appendices/Non-Player%20Characters.md#en-gertruda">Gertruda</a>. <b><em><a href="../Appendices/Non-Player%20Characters.md#en-gertruda">Gertruda</a></em></b>… »</p>
 </div>
 
+![[Arc_B_fe2905455f944f8381dd30e9bd0bd994.webp]]
+
 Si <a href="../Appendices/Non-Player%20Characters.md#en-doru">Doru</a> succombe à sa soif (voir **<a href="../Appendices/Non-Player%20Characters.md#en-doru">Doru</a> s'en souviendra** ci-dessus), il s'immobilise un instant, puis attaque. Lancez l'initiative.
 
 S'il résiste, lisez plutôt :
@@ -1064,6 +1097,8 @@ S'il résiste, lisez plutôt :
 <p>Après ce qui semble une éternité, le corps de <a href="../Appendices/Non-Player%20Characters.md#en-doru">Doru</a> se détend enfin. Ses muscles se relâchent, sa respiration se régularise et l'effort quitte son visage. Ses yeux restent clos un instant encore, puis s'ouvrent en papillonnant. Les crocs dans sa bouche se rétractent lentement, ne laissant que deux canines ordinaires.</p>
 <p>« Je n'ai pas cédé, murmure-t-il d'une voix rauque. Pas encore. »</p>
 </div>
+
+![[Arc_B_4f5893ee80aa4e639deabbf6c81f6616.webp]]
 
 <a href="../Appendices/Non-Player%20Characters.md#en-doru">Doru</a> remercie les joueurs et leur remet le symbole sacré sans protester. S'ils mentionnent ses crocs rétractés, il est surpris, mais en comprend la signification avec humilité et incrédulité. (Il a, après tout, lu le *Guide des vampires de <a href="../Appendices/Non-Player%20Characters.md#en-dr-rudolph-van-richten">Van Richten</a>* de nombreuses fois.)
 
@@ -1084,6 +1119,8 @@ S'ils lui disent avoir tué <a href="../Appendices/Non-Player%20Characters.md#en
 <p>Il déglutit et son visage se crispe, durcissant comme la pierre. « Il le fallait. Pour lui… et pour nous. »</p>
 </div>
 
+![[Arc_B_6ab4decd0bf74fa0b969217614cb4e6f.webp]]
+
 S'ils ont épargné <a href="../Appendices/Non-Player%20Characters.md#en-doru">Doru</a> et transmettent son dernier message, lisez plutôt :
 
 <div class="description">
@@ -1091,6 +1128,8 @@ S'ils ont épargné <a href="../Appendices/Non-Player%20Characters.md#en-doru">D
 <p>Les yeux brillants, il passe une main tremblante dans ses cheveux. Une multitude d'émotions se succèdent sur son visage : incrédulité, rage, chagrin, honte et, enfin, espoir. Il s'affaisse contre un banc, le corps secoué par l'effort. </p>
 <p>« Mon garçon, dit-il d'une voix étranglée. C'est… c'est toujours mon garçon ? » </p>
 </div>
+
+![[Arc_B_b9249082391e4835ad0a51ac42d80ded.webp]]
 
 Une fois son symbole récupéré, le <a href="../Appendices/Non-Player%20Characters.md#en-father-donavich">père Donavich</a> accepte volontiers de célébrer l'enterrement de <a href="../Appendices/Non-Player%20Characters.md#pnj-kolyan-indirovich">Kolyan</a>.
 
@@ -1123,6 +1162,8 @@ Et qu'il ne revienne jamais parmi nous.</p>
 <p><a href="../Appendices/Non-Player%20Characters.md#en-ismark-kolyanovich">Ismark</a> s'essuie les yeux. « <a href="../Appendices/Non-Player%20Characters.md#pnj-kolyan-indirovich">Kolyan Indirovich</a> possédait toutes les qualités d'un grand bourgmestre : bonté, compassion et justice. Mais avant tout, il était notre père, celui qui nous a appris à choisir le courage plutôt que la peur, l'espoir plutôt que le désespoir et le rire plutôt que le chagrin. Il nous a quittés, mais ses leçons et son souvenir resteront toujours. Puisse-t-il trouver le repos dans les bras du <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-morninglord">Seigneur de l'Aube</a>, et son héritage ne jamais être oublié. »</p>
 <p><a href="../Appendices/Non-Player%20Characters.md#en-ireena-kolyana">Ireena</a> fixe la tombe un instant, tordant nerveusement ses doigts. Enfin, elle dit doucement : « Quand tu m'as trouvée, j'étais une étrangère, une enfant perdue dans les bois. Mère et toi m'avez recueillie, soignée et aimée comme votre propre fille. Quand je te demandais pourquoi, tu me répondais toujours : parce que j'en avais besoin. » Elle hésite, les mots l'étranglant, puis reprend : « Je ne pourrai jamais vous rendre ce que vous m'avez donné. Mais, comme vous, je ne cesserai jamais d'essayer d'aider ceux qui en ont besoin. »</p>
 </div>
+
+![[Arc_B_4644c31621f047048a43f1f911ac2d8c.webp]]
 
 Les joueurs qui le souhaitent peuvent prononcer leurs propres paroles, prières ou hommages.
 
@@ -1171,6 +1212,8 @@ La fleur, trouvée par <a href="../Appendices/Non-Player%20Characters.md#en-iree
 
 Le bracelet d'argent, terni et manifestement vieux de plusieurs siècles, vaut 100 po. Sa surface extérieure porte un motif raffiné de lune et d'étoiles : une pierre de lune est enchâssée au centre de la lune et cinq lapis-lazuli forment les étoiles. À l'intérieur, une minuscule et élégante inscription en commun dit : « <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-tatyana-federovna">Tatyana</a> : puisses-tu trouver ta voie et la lumière, même dans les lieux les plus sombres. Mère et père. »
 
+![[Arc_B_3063d92030bc47b68eb7bb86ae553938.webp]]
+
 <a href="../Appendices/Non-Player%20Characters.md#en-ireena-kolyana">Ireena</a> ignore qui est <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-tatyana-federovna">Tatyana</a>. (À son insu, ce bracelet a été offert par les parents de <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-tatyana-federovna">Tatyana Federovna</a> pour ses dix-huit ans. Il s'est perdu dans les bois de Svalich lorsque <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-tatyana-federovna">Tatyana</a> s'est jetée du belvédère du château Ravenloft.)
 
 Après avoir montré le contenu du <a href="https://www.aidedd.org/regles/equipement/materiel/">coffre</a>, <a href="../Appendices/Non-Player%20Characters.md#en-ireena-kolyana">Ireena</a> retire son écharpe, révélant les morsures à son cou. Elle les effleure du doigt et grimace. « Je ne sais pas pourquoi il ne m'a pas tuée ou transformée, dit-elle entre ses dents, les poings serrés. Je ne sais pas si c'est un jeu pervers ou s'il aime simplement voir souffrir les gens. »
@@ -1207,6 +1250,8 @@ Dans cette version, les joueurs ne devraient avoir aucune raison de visiter la <
 
 <a href="../Appendices/Non-Player%20Characters.md#pnj-mary-la-folle">Mary la Folle</a> n'a pas caché <a href="../Appendices/Non-Player%20Characters.md#en-gertruda">Gertruda</a> dans cette maison toute sa vie. Celle-ci a connu une existence assez ordinaire, malgré une mère veuve plutôt autoritaire. (Enfants, <a href="../Appendices/Non-Player%20Characters.md#en-ireena-kolyana">Ireena</a> et <a href="../Appendices/Non-Player%20Characters.md#en-gertruda">Gertruda</a> se sont d'abord rapprochées autour de la perte de leurs parents : la mère d'<a href="../Appendices/Non-Player%20Characters.md#en-ireena-kolyana">Ireena</a> et le père de <a href="../Appendices/Non-Player%20Characters.md#en-gertruda">Gertruda</a>.) Ce dernier était marchand. Il l'a élevée avec des histoires de grands seigneurs et de grandes dames, consacrant parfois leurs maigres ressources à lui acheter aux caravanes vistani des livres sur la diplomatie et l'histoire militaire.
 
+![[Arc_B_52b56a9ab1e345739325caeff716d005.webp]]
+
 Le premier niveau de cette vieille maison sale est une unique pièce divisée en plusieurs espaces. Au nord, une petite cuisine possède des plans de travail tachés et poussiéreux. Un verre brisé gît au sol et un repas pour deux pourrit sur une table couverte d'une nappe bleue crasseuse. (Après avoir découvert la disparition de <a href="../Appendices/Non-Player%20Characters.md#en-gertruda">Gertruda</a>, <a href="../Appendices/Non-Player%20Characters.md#pnj-mary-la-folle">Mary</a> s'est servi un verre de vin pour calmer ses nerfs, puis l'a laissé tomber de désespoir.)
 
 Au sud, un petit salon contient une cheminée, deux fauteuils confortables et un tapis sale. Un escalier mène au deuxième niveau.
@@ -1216,3 +1261,4 @@ Le couloir du deuxième niveau dessert trois portes de bois. L'une donne sur une
 La troisième porte, entrouverte, donne sur la chambre de <a href="../Appendices/Non-Player%20Characters.md#en-gertruda">Gertruda</a>. Devant elle, un plateau et la théière et la tasse qu'il portait se sont brisés au sol. (<a href="../Appendices/Non-Player%20Characters.md#pnj-mary-la-folle">Mary</a> apportait du thé à sa fille lorsqu'elle a découvert son absence et a tout lâché d'effroi.)
 
 La chambre de <a href="../Appendices/Non-Player%20Characters.md#en-gertruda">Gertruda</a> contient une robe maladroitement tissée à la main, une étagère portant une douzaine de livres abondamment lus et cornés, une brosse à cheveux, un tapis et une fenêtre ouverte.
+

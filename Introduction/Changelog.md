@@ -1,5 +1,79 @@
 Les versions 3.0 et suivantes décrivent les travaux de **Curse of Strahd De-Reloaded**, par **LazyLuigi**. Le journal original de **DragnaCarta**, traduit en français, est conservé ensuite sans modification de ses dates.
 
+<a id="de-illustrations-arc-b-2026-12-01"></a>
+# Correctif 3.5.0.19 (1er décembre 2026)
+* Ajout de vingt-cinq illustrations de scène dans [Arc B : Bienvenue en Barovie](../Act%20I%20-%20Into%20the%20Mists/Arc%20B%20-%20Welcome%20to%20Barovia.md), des portes de Barovie à la crypte de l’église.
+* Ajout de cartes de combat pour la foule en colère et la descente dans la crypte de l’arc B, et pour la meute de [Arc A : S’échapper de la Maison de la Mort](../Act%20I%20-%20Into%20the%20Mists/Arc%20A%20-%20Escape%20From%20Death%20House.md#de-meute).
+* Retrait des portraits d’Ismark et d’Ireena dans l’arc B.
+
+<a id="de-menu-outils-2026-12-01"></a>
+# Correctif 3.5.0.18 (1er décembre 2026)
+* Ajout du menu Outils à côté des réglages de lecture.
+* Mise à jour de l’estimateur avec quatre heures jouées au prologue et quatre à l’arc A, pour des séances de trois heures.
+
+<a id="de-retrait-portrait-doru-2026-11-30"></a>
+# Correctif 3.5.0.17 (30 novembre 2026)
+* Retrait du portrait de Doru qui suivait son apparition dans la crypte de l’arc B.
+* Ajout du retrait par clic droit des portraits de référence affichés dans une page du guide.
+
+<a id="de-preparation-prompts-paralleles-2026-11-30"></a>
+# Correctif 3.5.0.16 (30 novembre 2026)
+* Préparation simultanée de plusieurs prompts par clic droit pendant la génération des images d’un même arc.
+
+<a id="de-suivi-des-vues-2026-11-30"></a>
+# Correctif 3.5.0.15 (30 novembre 2026)
+* Affichage des scènes et des vues en cours de génération dans un encart en tête de l’arc.
+* Reprise intégrale des encadrés descriptifs dans les prompts d’illustration, avec les portraits de la scène.
+
+<a id="de-analyse-astra-62-2026-11-30"></a>
+# Correctif 3.5.0.14 (30 novembre 2026)
+* Passage à GPT‑6.2 Astra pour l’analyse des arcs et la rédaction des prompts d’illustrations et de cartes de combat.
+
+<a id="de-edition-texte-2026-11-30"></a>
+# Correctif 3.5.0.13 (30 novembre 2026)
+* Ajout de l’édition d’un passage par clic droit dans le lecteur local, avec enregistrement dans le guide par la touche Entrée.
+
+<a id="de-generation-mj-2026-11-30"></a>
+# Correctif 3.5.0.12 (30 novembre 2026)
+* Utilisation de la commande de génération du MJ pour les illustrations, les cartes de combat et les retouches.
+
+<a id="de-generations-paralleles-2026-11-30"></a>
+# Correctif 3.5.0.11 (30 novembre 2026)
+* Ajout de la génération simultanée des vues sur plusieurs propositions d’un même arc.
+
+<a id="de-deplacement-image-2026-11-30"></a>
+# Correctif 3.5.0.10 (30 novembre 2026)
+* Ajout du déplacement d’une image et de son crédit par clic droit, dans la même page ou vers une autre page du guide.
+
+<a id="de-images-jointes-2026-11-30"></a>
+# Correctif 3.5.0.9 (30 novembre 2026)
+* Ajout de références visuelles dès la demande d’illustration ou de carte de combat, pour la rédaction du prompt et la génération des vues.
+
+<a id="de-retouche-image-2026-11-30"></a>
+# Correctif 3.5.0.8 (30 novembre 2026)
+* Ajout de la retouche par clic droit sur une image du guide, avec instructions libres, références visuelles facultatives et aperçu avant validation.
+
+<a id="de-atelier-visages-2026-11-30"></a>
+# Correctif 3.5.0.7 (30 novembre 2026)
+* Précision du cadre médiéval pour les illustrations et les cartes de combat, jusque dans les traces au sol.
+* Ajout d’une consigne de fidélité aux visages des personnages dont un portrait accompagne l’illustration.
+
+<a id="de-brume-tours-2026-11-30"></a>
+# Correctif 3.5.0.6 (30 novembre 2026)
+* Intégration des jetons à la brume et à la pénombre des cartes de combat, avec les repères des personnages joueurs au premier plan.
+* Activation de la vision dans le noir de chaque personnage joueur pendant son propre tour de combat.
+
+<a id="de-copie-ennemis-2026-11-30"></a>
+# Correctif 3.5.0.5 (30 novembre 2026)
+* Rétablissement du scintillement des lumières froides et vertes sur les cartes de combat.
+* Ajout de la duplication d’un ennemi avec tous ses réglages en survolant son pion et en appuyant sur D dans l’onglet Préparation.
+
+<a id="de-suivi-astra-2026-11-30"></a>
+# Correctif 3.5.0.4 (30 novembre 2026)
+* Correction de la disparition temporaire d’une carte validée puis convertie en illustration au rechargement du lecteur.
+* Ajout du suivi en direct de l’analyse d’un arc dans le lecteur du MJ, avec le temps écoulé et le dernier message d’Astra.
+* Navigation entre les vues générées avec les flèches, fermeture de l’aperçu avec Échap et validation de la vue affichée avec Entrée.
+
 <a id="de-exethanter-fantome-2026-11-28"></a>
 # Correctif 3.5.0.3 (28 novembre 2026)
 * Exethanter est un fantôme partout, comme dans [Arc S : Une épée de lumière solaire](../Act%20IV%20-%20Secrets%20of%20the%20Ancient/Arc%20S%20-%20A%20Sword%20of%20Sunlight.md) : le [Résumé de l’aventure](../Chapter%203%20-%20Running%20the%20Game/Adventure%20Summary.md), [Arc H : L’âme perdue](../Act%20II%20-%20The%20Shadowed%20Town/Arc%20H%20-%20The%20Lost%20Soul.md), [Mener l’aventure](../Chapter%203%20-%20Running%20the%20Game/Running%20the%20Adventure.md) et [Création des personnages](../Chapter%201%20-%20Beginning%20the%20Campaign/Character%20Creation.md) ne parlent plus de liche ni de mémoire à lui rendre : les joueurs le libèrent des liens de Patrina

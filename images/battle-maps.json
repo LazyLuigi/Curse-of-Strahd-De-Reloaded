@@ -1,6 +1,6 @@
 {
   "images/Act I - Into the Mists/Arc A - Escape From Death House/Arc_A-Escape_From_Death_House_1d24b933_BattleMap_22x12.jpg": {
-    "nom": "01-Premier-Etage",
+    "nom": "02-Premier-Etage",
     "grille": {"cols": 22, "rows": 12, "x": 81.8, "y": 79.4, "l": 1436.5, "h": 767.5},
     "lumiere": "penombre",
     "penombre": 0.85,
@@ -37,7 +37,7 @@
     ]
   },
   "images/Act I - Into the Mists/Arc A - Escape From Death House/Arc_A-Escape_From_Death_House_354e8a71_BattleMap_24x12.jpg": {
-    "nom": "03-Grenier",
+    "nom": "04-Grenier",
     "grille": {"cols": 24, "rows": 12, "x": 106.5, "y": 79.1, "l": 1444.7, "h": 748.9},
     "lumiere": "noir",
     "penombre": 1.0,
@@ -70,7 +70,7 @@
     ]
   },
   "images/Act I - Into the Mists/Arc A - Escape From Death House/Arc_A-Escape_From_Death_House_4ec07af7_BattleMap_22x12.webp": {
-    "nom": "02-Second-Etage",
+    "nom": "03-Second-Etage",
     "grille": {"cols": 22, "rows": 12, "x": 94.6, "y": 87.1, "l": 1428.7, "h": 746.9},
     "lumiere": "penombre",
     "penombre": 0.9,
@@ -113,7 +113,7 @@
     ]
   },
   "images/Act I - Into the Mists/Arc A - Escape From Death House/Arc_A-Escape_From_Death_House_rdc_BattleMap_25x14.webp": {
-    "nom": "00-RDC",
+    "nom": "01-RDC",
     "grille": {"cols": 25, "rows": 14, "x": 8.8, "y": 26.1, "l": 1634.9, "h": 877.4},
     "lumiere": "penombre",
     "penombre": 0.8,
@@ -158,8 +158,88 @@
       {"id": "l1795172249706", "x": 278, "y": 804, "vive": 4.0, "faible": 1.0, "teinte": "chaude"}
     ]
   },
+  "images/Act I - Into the Mists/Arc A - Escape From Death House/Arc_A_0e4bcbccb00f4c2d8d10341e7d5ed134_BattleMap_30x20.webp": {
+    "nom": "00-Route",
+    "grille": {"cols": 30, "rows": 20, "x": 5.3, "y": 7.8, "l": 1526.5, "h": 992.0},
+    "lumiere": "penombre",
+    "penombre": 0.8,
+    "joueurs": [
+      [24, 10],
+      [20, 10],
+      [23, 9],
+      [22, 9],
+      [21, 10]
+    ],
+    "pions": [
+      {"camp": "ennemi", "nom": "Loup", "col": 23, "row": 14, "pv": 11, "ca": 13, "init": 2, "vitesse": 12.0},
+      {"camp": "ennemi", "nom": "Loup Sanguinaire", "col": 26, "row": 18, "pv": 37, "cache": true, "ca": 14, "init": 2, "vitesse": 15.0},
+      {"camp": "ennemi", "nom": "Loup", "col": 23, "row": 5, "pv": 11, "ca": 13, "init": 2, "vitesse": 12.0},
+      {"camp": "ennemi", "nom": "Loup", "col": 19, "row": 13, "pv": 11, "ca": 13, "init": 2, "vitesse": 12.0},
+      {"camp": "ennemi", "nom": "Loup", "col": 27, "row": 12, "pv": 11, "ca": 13, "init": 2, "vitesse": 12.0},
+      {"camp": "ennemi", "nom": "Loup", "col": 19, "row": 6, "pv": 11, "ca": 13, "init": 2, "vitesse": 12.0},
+      {"camp": "ennemi", "nom": "Loup", "col": 28, "row": 8, "pv": 11, "ca": 13, "init": 2, "vitesse": 12.0},
+      {"camp": "ennemi", "nom": "Loup Sanguinaire", "col": 25, "row": 2, "pv": 37, "cache": true, "ca": 14, "init": 2, "vitesse": 15.0},
+      {"camp": "ennemi", "nom": "Loup Sanguinaire", "col": 14, "row": 2, "pv": 37, "cache": true, "ca": 14, "init": 2, "vitesse": 15.0},
+      {"camp": "ennemi", "nom": "Loup Sanguinaire", "col": 14, "row": 18, "pv": 37, "cache": true, "ca": 14, "init": 2, "vitesse": 15.0}
+    ],
+    "murs": {"format": "deflate", "empreinte": "75172dc5", "e": {"auto": true, "tolerance": 20, "taille": 16, "boites": [], "exclus": []}, "detecte": "7cExAQAAAMKg9U9tDQ+gAAAAAAAAAAAAAACAdwM=", "ajouts": "7cExAQAAAMKg9U9tDQ+gAAAAAAAAAAAAAACAdwM=", "retraits": "7cExAQAAAMKg9U9tDQ+gAAAAAAAAAAAAAACAdwM="},
+    "lumieres": [
+      {"id": "l1796042020154", "x": 1027, "y": 281, "vive": 1.0, "faible": 1.0, "teinte": "froide"}
+    ]
+  },
+  "images/Act I - Into the Mists/Arc B - Welcome to Barovia/Arc_B_467cd82add214eaebe7b00fc65773f4c_BattleMap_21x17.webp": {
+    "nom": "03-La crypte de Doru",
+    "grille": {"cols": 21, "rows": 17, "x": 0.0, "y": 0.0, "l": 1448.0, "h": 1086.0},
+    "lumiere": "noir",
+    "penombre": 0.95,
+    "joueurs": [
+      [16, 4],
+      [15, 4],
+      [16, 3],
+      [16, 5],
+      [14, 3]
+    ],
+    "pions": [
+      {"camp": "ennemi", "nom": "Doru", "col": 2, "row": 14, "pv": 50, "ca": 10, "init": 3, "vitesse": 9.0}
+    ],
+    "grilleStyle": {"visible": false, "nettete": 22, "couleur": "#ffffff", "epaisseur": 1.0},
+    "murs": {"format": "deflate", "empreinte": "fcf13ba2", "e": {"auto": true, "tolerance": 32, "taille": 31, "boites": [], "exclus": []}, "detecte": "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", "ajouts": "7Zi7bQMxEER5YMCQJVwpLO1UmkpRCQoVGKYzU9jRjnCAYQPGeyF3OTu8T8ApBQAAAAAA4P/S7nFlN81TmmX7N3Xewkr/zKXnQ2Zd0+Yj+qiy/cmiCM3cR5vxQGNesuZtfoSVLmdeHFGoWdNBaLOmo5DMckIyywnpAzJC+oCehdR02vzKdP55jFhzpnusOdNVasZ0mbH2Y6a1ZkzrgYb5EUc03fJvqXSpmRNuUtvz5jLyj/KF9JlmAAAAAAAA+Hs0jnLNco1teaJS5fZZ3dU9Cm02JHm7faEZgIkQ9J5vIgS957sIQaa63EMjIms6nt6aji/Rmw55gzOtYZwxrQmiC2tOmZYE8ZxpCWQWaloDmYWY1kBmsctUE8hoRFTNf2ymKp1kBwAAAAAAfokv", "retraits": "7Zoxstw2DIapUaFSraswR8gNdK0UmWg9KVL6CD7K00yKlDmC5crlkytvxpxFImpB/ADIfbtdMrNsnlaCwA8ACZLQC+HZnu3Z/i9teUSYTg8Iz+leyY5SvF81EdF6r/BEROd7hUciutwr3O8cD0Hf7eoIFnZvmdqhO952+SgY85v0oxgYN/fQuCqK5sFydDYKUZg7cr0aXw0knc/GHzMRqd566CnqTnPItGp4d9D2DFlYqZ7k3c4SOtUDvDsr5x0Yavh0cB1Vn10RFjdFMbHXzhNh8JiIaOiZPMggcZkU9CTC4lS5HBX0SBXVY+HQ0ANVVRcOBQ3uQIeU9zQ0WCgOkd41dARhGQrz4l6z0AI4Fg4F3aOwhK50oqFRWPosHG1o4GCFN6A9R9f2NHBwPOempyV0JWnE5vAAjlQeo3Bf5+Bx1TfHNHBMfEUKOlY5SvKaTV6pcZTkFSn82uIohNP1aqBlBuyR6DI6Dh5MPW0z5jGitbCUIdTxFaUJ89iepD0Hdz7RR7WE/QzzvHiKgzj6dbdAF09xEHuVgowDS5d8ZRMtzgIZTCtDu6U0Oo7hLIRm/ZdZwHc4iL1f/2UWuCCSX/8nB80zcX+yauzRCfNM3AnPmqQ4D/L6qRCmuT4LxHKeAXMWVh5h50kEeORFom2i+myUOwK9RjNCmAOWTf5L62iCHlsWhom2geocsNZfex7p3NuRamdLGR49pc6OEOaQxbnMrUugBod0J9B+0+fDAgnBzphooXksdbRVdj0GumTTKU0WOjhofjxQdNCxBR3oL7LQfQs6xC/kpnkTevhODjq2oDujBTgq0LPRApPcQ0/kLGTo4iNYt7yFk+XgTnrjpwAZwUOb+wHS2PpTHVq5o6QxpiuLftTGgIugQx7Tg/ed5F7WwROxq/iu5F7WwRPx6FNn6gLNtzsFbTI1Q5fbGlpbWKAPmbUscjehs46elhLx2QdcQ++HANkhuLDIgnFopoUjPlY8PSLHfqKSLOad1ysOInpfslj2kt5GqojPRJtksb19UCQq4hNRwh0C0auKjOLYBX5L5gGqRo7d7RvJIqfGr+XYBS6wyGF0dXfpKvBnMiHYahynQ+ArmRCoPRZoyCWEaxBlw4ODDzRkgU+btlDFcaQjx+4a9j/fzoZPTQI6lpxdwwQPY5WjPGADDmcNVY4CuF6tWg20LZvEq6tR09ziOGjXDiMs0LbwoE4PwUBbDnWKWewtWwCBQy53O9sbVQ4HXSmAtKFtAURxOGhbEEIOB21rX8jhoF3tCzkctHUeni4dtKseeWjpzFWxgCM5o60wHtTcHVeDg4OazR4eGnqVLXILGqyHfX0DGk082dcdNCha7esOGlztnOfrhXAmds5zws6xt6C9Y+WGL3K60bCDJXR9HRqyWG2XoIMIWeyPuoXgachief/tLQR3QOpNWcerjQvOxEX6CnXvgTCsF0tEoyuOZudl6K4acz/HMzTfb2xBypMDulcKvO+uzjug/abYzNoLQJcHtYMUGH9A//vH78nQQoHeO3nn92RYEwJPn4o9SI0WgqdXsQeEMeAwPHh/ZnyNFkpnSexBExvrBUQMTPQxzNCLQMNQxbBAytsEESeYd4eBRg4/8EpJZXQcCL3I++Bp8Ad6Gramaa9wkuPwsyVr3NFfXFxweAD0Ut02+RXxcF51HahA52FaX7w8dH7/fSYYbzgP3t+ycGec158H2+F4lJhKVoCI/yIx38B5L+xBBf2DL9RRPjDkgBjowRfqoLw2mRlwclVOKKiOBvpHt+mHgmpPNtm4Kmfp6uQ/Rkq4PHR0i9cN6MGl6hvQHdnkewt6blRL5DZ0FVtVm2I4dGUjDpquhkNQO7Lrsz1eYfV1JrO5cdBlTmzlZNOGhpE4kFVdNDWg63nMQa9BaQlhWCR/WOgzX7LqMcm83Qw02TUUk6k9YNPG70HlWjRV7oFq/dlj8b3hE/WBiVRVQLUUTCqtQGvVpscmdDne3wXNx2poq424Um3unG3ElWqDwSN9rghfHN2p6TzZ9lnoKsfZqPh2vsFBxu6/dW3TtM/6Z9K1TbJPVbuY2qZpL/qnqW3eblxhCtZNtbZI6fsOYYauetq0tUBXPa3b1j8AvYUHoM/hAegUHoBO4QHoFB6ATuEN6I9wfQlvQH/BH1hFfq0In/HHCarI32uc5rRQSt+XCshFTYsVvjN/qNqIbRtKFfnzm8KS8oZ0z3wppe/f7xCuLTjNxp6uZg/XTvcN0yWPNv05J7e8K/zkAOCj5KgeTLIw5q1tjof8C4epyE5nHuZZ27ug28RVAdkN5nHuyzHXz5/23kgpNP5TrVIeGX3l5tme7dme7b/X/gE="},
+    "lumieres": [
+      {"id": "l1796118398387", "x": 1058, "y": 26, "vive": 6.0, "faible": 6.0, "teinte": "froide"}
+    ]
+  },
+  "images/Act I - Into the Mists/Arc B - Welcome to Barovia/Arc_B_e2399a1785f44701bb8c9b7307d14605_BattleMap_33x24.webp": {
+    "nom": "00-La demeure",
+    "grille": {"cols": 33, "rows": 24, "x": 0.0, "y": 0.0, "l": 1448.0, "h": 1086.0},
+    "lumiere": "jour",
+    "penombre": 0.0,
+    "joueurs": [
+      [14, 15],
+      [20, 14],
+      [19, 15],
+      [17, 15],
+      [22, 12]
+    ],
+    "pions": [
+      {"camp": "ennemi", "nom": "Vi", "col": 19, "row": 12, "pv": 4, "ca": 10, "init": 0, "vitesse": 9.0},
+      {"camp": "ennemi", "nom": "Vi", "col": 14, "row": 12, "pv": 4, "ca": 10, "init": 0, "vitesse": 9.0},
+      {"camp": "ennemi", "nom": "Vi", "col": 16, "row": 13, "pv": 4, "ca": 10, "init": 0, "vitesse": 9.0},
+      {"camp": "ennemi", "nom": "Vi", "col": 17, "row": 13, "pv": 4, "ca": 10, "init": 0, "vitesse": 9.0},
+      {"camp": "ennemi", "nom": "Vi", "col": 10, "row": 11, "pv": 4, "ca": 10, "init": 0, "vitesse": 9.0},
+      {"camp": "ennemi", "nom": "Vi", "col": 7, "row": 11, "pv": 4, "ca": 10, "init": 0, "vitesse": 9.0},
+      {"camp": "ennemi", "nom": "Vi", "col": 13, "row": 10, "pv": 4, "ca": 10, "init": 0, "vitesse": 9.0},
+      {"camp": "ennemi", "nom": "Vi", "col": 20, "row": 13, "pv": 4, "ca": 10, "init": 0, "vitesse": 9.0},
+      {"camp": "ennemi", "nom": "Vi", "col": 13, "row": 13, "pv": 4, "ca": 10, "init": 0, "vitesse": 9.0},
+      {"camp": "ennemi", "nom": "Vi", "col": 11, "row": 11, "pv": 4, "ca": 10, "init": 0, "vitesse": 9.0},
+      {"camp": "ennemi", "nom": "Vi", "col": 9, "row": 13, "pv": 4, "ca": 10, "init": 0, "vitesse": 9.0},
+      {"camp": "pnj", "nom": "Ireena", "col": 17, "row": 10, "pv": 14, "ca": 15, "init": 1, "vitesse": 9.0},
+      {"camp": "pnj", "nom": "Kolyan", "col": 16, "row": 10, "pv": 5, "ca": 9, "init": 0, "vitesse": 9.0}
+    ],
+    "grilleStyle": {"visible": false, "nettete": 22, "couleur": "#ffffff", "epaisseur": 1.0},
+    "murs": {"format": "deflate", "empreinte": "34ca6c6d", "e": {"auto": false, "tolerance": 20, "taille": 16, "boites": [], "exclus": []}, "detecte": "7cEBDQAAAMKg909tDjegAAAAAAAAAAAAAACARwM=", "ajouts": "7cEBDQAAAMKg909tDjegAAAAAAAAAAAAAACARwM=", "retraits": "7cEBDQAAAMKg909tDjegAAAAAAAAAAAAAACARwM="}
+  },
   "images/Act I - Into the Mists/Arc B - Welcome to Barovia/Eastern-Barricades_BattleMap_34x21.webp": {
-    "nom": "00-Barricades",
+    "nom": "01-Barricades",
     "grille": {"cols": 34, "rows": 21, "x": 7.7, "y": 3.6, "l": 1518.2, "h": 1011.1},
     "lumiere": "penombre",
     "penombre": 0.85,
@@ -170,37 +250,75 @@
       [1, 13],
       [1, 10]
     ],
-    "grilleStyle": {"visible": false, "nettete": 22, "couleur": "#ffffff", "epaisseur": 1.0},
+    "pions": [
+      {"camp": "ennemi", "nom": "zombie", "col": 23, "row": 9, "pv": 22, "ca": 8, "init": -2, "vitesse": 6.0},
+      {"camp": "ennemi", "nom": "zombie", "col": 21, "row": 7, "pv": 22, "ca": 8, "init": -2, "vitesse": 6.0},
+      {"camp": "ennemi", "nom": "zombie", "col": 21, "row": 12, "pv": 22, "ca": 8, "init": -2, "vitesse": 6.0},
+      {"camp": "ennemi", "nom": "zombie", "col": 20, "row": 10, "pv": 22, "ca": 8, "init": -2, "vitesse": 6.0},
+      {"camp": "ennemi", "nom": "zombie", "col": 19, "row": 15, "pv": 22, "ca": 8, "init": -2, "vitesse": 6.0},
+      {"camp": "ennemi", "nom": "zombie", "col": 19, "row": 6, "pv": 22, "ca": 8, "init": -2, "vitesse": 6.0},
+      {"camp": "ennemi", "nom": "zombie", "col": 23, "row": 11, "pv": 22, "cache": true, "ca": 8, "init": -2, "vitesse": 6.0},
+      {"camp": "ennemi", "nom": "zombie", "col": 22, "row": 7, "pv": 22, "cache": true, "ca": 8, "init": -2, "vitesse": 6.0},
+      {"camp": "ennemi", "nom": "goule", "col": 24, "row": 9, "pv": 22, "cache": true, "ca": 12, "init": 2, "vitesse": 9.0},
+      {"camp": "ennemi", "nom": "goule", "col": 22, "row": 13, "pv": 22, "cache": true, "ca": 12, "init": 2, "vitesse": 9.0},
+      {"camp": "ennemi", "nom": "Necrophage", "col": 28, "row": 9, "pv": 45, "cache": true, "ca": 14, "init": 2, "vitesse": 9.0},
+      {"camp": "ennemi", "nom": "Propagateur", "col": 7, "row": 1, "pv": 130, "cache": true, "ca": 10, "init": 0, "vitesse": 9.0},
+      {"camp": "pnj", "nom": "Bildarth", "col": 7, "row": 11},
+      {"camp": "pnj", "nom": "Parriwimple", "col": 7, "row": 8, "pv": 67, "ca": 13, "init": 1, "vitesse": 9.0}
+    ],
+    "grilleStyle": {"visible": true, "nettete": 22, "couleur": "#ffffff", "epaisseur": 1.0},
     "murs": {"format": "deflate", "empreinte": "75172dc5", "e": {"auto": false, "tolerance": 20, "taille": 16, "boites": [], "exclus": []}, "detecte": "7cExAQAAAMKg9U9tDQ+gAAAAAAAAAAAAAACAdwM=", "ajouts": "7cExAQAAAMKg9U9tDQ+gAAAAAAAAAAAAAACAdwM=", "retraits": "7cExAQAAAMKg9U9tDQ+gAAAAAAAAAAAAAACAdwM="},
+    "notes": [
+      {"id": "n1796129460658", "x": 179, "y": 1024, "texte": "Bouteilles enflamées"},
+      {"id": "n1796129557167", "x": 805, "y": 266, "texte": "Vague 1"},
+      {"id": "n1796129563084", "x": 1024, "y": 311, "texte": "Vague 2 (round 3)"},
+      {"id": "n1796129572813", "x": 1277, "y": 417, "texte": "Vague3 (round 7)"},
+      {"id": "n1796130387941", "x": 338, "y": 26, "texte": "Vague 3 (round 7)"}
+    ],
     "lumieres": [
-      {"id": "l1795704924964", "x": 409, "y": 284, "vive": 3.0, "faible": 6.0, "teinte": "chaude"},
-      {"id": "l1795704930250", "x": 435, "y": 525, "vive": 3.0, "faible": 6.0, "teinte": "chaude"},
-      {"id": "l1795704931448", "x": 406, "y": 741, "vive": 3.0, "faible": 6.0, "teinte": "chaude"},
+      {"id": "l1795704924964", "x": 409, "y": 284, "vive": 2.0, "faible": 9.0, "teinte": "chaude"},
+      {"id": "l1795704930250", "x": 434, "y": 518, "vive": 2.0, "faible": 9.0, "teinte": "chaude"},
+      {"id": "l1795704931448", "x": 406, "y": 741, "vive": 2.0, "faible": 9.0, "teinte": "chaude"},
       {"id": "l1795704932796", "x": 126, "y": 331, "vive": 2.0, "faible": 1.0, "teinte": "chaude"},
-      {"id": "l1795705191342", "x": 8, "y": 570, "vive": 0.0, "faible": 8.0, "teinte": "chaude"}
+      {"id": "l1795705191342", "x": 8, "y": 570, "vive": 0.0, "faible": 8.0, "teinte": "chaude"},
+      {"id": "l1796129403034", "x": 135, "y": 1076, "vive": 2.0, "faible": 2.0, "teinte": "chaude"},
+      {"id": "l1796129411297", "x": 224, "y": 1081, "vive": 2.0, "faible": 2.0, "teinte": "chaude"}
     ]
   },
   "images/Act I - Into the Mists/Arc B - Welcome to Barovia/Town-Square_4k_NoGrid_30x20_136PPI_Gloom_Fog_BattleMap_30x20.jpg": {
-    "nom": "01-Place",
+    "nom": "02-Place",
     "grille": {"cols": 30, "rows": 20, "x": 0.0, "y": 0.0, "l": 1536.0, "h": 1024.0},
     "lumiere": "penombre",
-    "penombre": 0.75,
+    "penombre": 0.85,
     "joueurs": [
-      [26, 3],
-      [27, 3],
-      [25, 3],
-      [24, 4],
-      [27, 4]
+      [22, 18],
+      [23, 16],
+      [18, 14],
+      [21, 16],
+      [21, 14]
     ],
+    "pions": [
+      {"camp": "ennemi", "nom": "Propagateur", "col": 3, "row": 9, "pv": 78, "ca": 10, "init": 0, "vitesse": 9.0},
+      {"camp": "pnj", "nom": "Ismark", "col": 8, "row": 10, "pv": 58, "ca": 17, "init": 1, "vitesse": 9.0},
+      {"camp": "objet", "nom": "Enfants", "col": 25, "row": 12, "couleur": 0},
+      {"camp": "objet", "nom": "Vieux", "col": 22, "row": 11, "couleur": 1},
+      {"camp": "objet", "nom": "Malades", "col": 23, "row": 9, "couleur": 2}
+    ],
+    "grilleStyle": {"visible": false, "nettete": 22, "couleur": "#ffffff", "epaisseur": 1.0},
     "murs": {"format": "deflate", "empreinte": "75172dc5", "e": {"auto": false, "tolerance": 20, "taille": 16, "boites": [], "exclus": []}, "detecte": "7cExAQAAAMKg9U9tDQ+gAAAAAAAAAAAAAACAdwM=", "ajouts": "7cExAQAAAMKg9U9tDQ+gAAAAAAAAAAAAAACAdwM=", "retraits": "7cExAQAAAMKg9U9tDQ+gAAAAAAAAAAAAAACAdwM="},
     "lumieres": [
       {"id": "l1795706815263", "x": 838, "y": 422, "vive": 3.0, "faible": 6.0, "teinte": "chaude"},
       {"id": "l1795706876697", "x": 1173, "y": 65, "vive": 1.0, "faible": 2.0, "teinte": "chaude"},
       {"id": "l1795708064250", "x": 248, "y": 213, "vive": 1.0, "faible": 2.0, "teinte": "chaude"},
-      {"id": "l1795708066964", "x": 169, "y": 423, "vive": 1.0, "faible": 2.0, "teinte": "chaude"},
-      {"id": "l1795708069089", "x": 412, "y": 408, "vive": 1.0, "faible": 2.0, "teinte": "chaude"},
+      {"id": "l1795708066964", "x": 169, "y": 423, "vive": 1.0, "faible": 4.0, "teinte": "chaude"},
+      {"id": "l1795708069089", "x": 412, "y": 408, "vive": 1.0, "faible": 4.0, "teinte": "chaude"},
       {"id": "l1795708140802", "x": 1517, "y": 58, "vive": 1.0, "faible": 2.0, "teinte": "chaude"},
-      {"id": "l1795708151278", "x": 1513, "y": 982, "vive": 1.0, "faible": 2.0, "teinte": "chaude"}
+      {"id": "l1795708151278", "x": 1513, "y": 982, "vive": 1.0, "faible": 2.0, "teinte": "chaude"},
+      {"id": "l1796130587009", "x": 940, "y": 1024, "vive": 1.0, "faible": 2.0, "teinte": "chaude"},
+      {"id": "l1796130590369", "x": 187, "y": 983, "vive": 1.0, "faible": 2.0, "teinte": "chaude"},
+      {"id": "l1796130592599", "x": 55, "y": 332, "vive": 1.0, "faible": 2.0, "teinte": "chaude"},
+      {"id": "l1796130597004", "x": 450, "y": 925, "vive": 1.0, "faible": 2.0, "teinte": "chaude"},
+      {"id": "l1796130629826", "x": 1230, "y": 546, "vive": 1.0, "faible": 4.0, "teinte": "chaude"}
     ]
   },
   "images/Act I - Into the Mists/Prologue - Le Feu et les Brumes/Prologue-Le_Feu_et_les_Brumes_57504a1f_BattleMap_16x12.jpg": {
