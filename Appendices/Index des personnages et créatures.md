@@ -420,7 +420,7 @@ Cet index rassemble les fiches disponibles et les renvois vers les descriptions 
 | <a id="ref-nom-isabella"></a>Isabella | Isabella | [Section du guide](../Chapter%202%20-%20The%20Land%20of%20Barovia/History%20of%20Barovia.md#en-rise-of-castle-ravenloft) |
 | <a id="ref-nom-ismark-kolyanovich"></a>Ismark Kolyanovich | Ismark Kolyanovich | [Fiche de l’annexe](Non-Player%20Characters.md#en-ismark-kolyanovich) |
 | <a id="ref-nom-ismark-the-great"></a>Ismark le Grand | Ismark the Great | [Fiche de l’annexe](Non-Player%20Characters.md#pnj-ismark-le-grand) |
-| <a id="ref-nom-ismark-the-lesser"></a>Ismark le Petit | Ismark the Lesser | [Section du guide](../Chapter%202%20-%20The%20Land%20of%20Barovia/Lore%20of%20Barovia.md#en-barovians) |
+| <a id="ref-nom-ismark-the-lesser"></a>Ismark le Moindre | Ismark the Lesser | [Section du guide](../Chapter%202%20-%20The%20Land%20of%20Barovia/Lore%20of%20Barovia.md#en-barovians) |
 | <a id="ref-nom-ithuriel"></a>Ithuriel | Ithuriel | [Fiche de l’annexe](Non-Player%20Characters.md#en-the-abbot) |
 | <a id="ref-nom-izek-strazni"></a>Izek Strazni | Izek Strazni | [Fiche de l’annexe](Non-Player%20Characters.md#en-izek-strazni) |
 | <a id="ref-nom-jakarion"></a>Jakarion | Jakarion | [Section du guide](Non-Player%20Characters.md#en-vilnius) |

@@ -1,5 +1,21 @@
 Les versions 3.0 et suivantes décrivent les travaux de **Curse of Strahd De-Reloaded**, par **LazyLuigi**. Le journal original de **DragnaCarta**, traduit en français, est conservé ensuite sans modification de ses dates.
 
+<a id="de-ismark-le-moindre-2026-12-01"></a>
+# Correctif 3.5.0.24 (1er décembre 2026)
+* Renommage du surnom moqueur d’Ismark Kolyanovich : « Ismark le Petit » devient « Ismark le Moindre ».
+
+<a id="de-verification-reference-relecture-2026-12-01"></a>
+# Correctif 3.5.0.23 (1er décembre 2026)
+* Correction de la vérification du réglage « aucune » pour la comparaison des versions de relecture.
+
+<a id="de-gras-commande-b-2026-12-01"></a>
+# Correctif 3.5.0.22 (1er décembre 2026)
+* Ajout du raccourci ⌘B sur Mac pour appliquer ou retirer le gras dans le lecteur local.
+
+<a id="de-raccourci-gras-2026-12-01"></a>
+# Correctif 3.5.0.21 (1er décembre 2026)
+* Ajout du raccourci Ctrl+B dans le lecteur local pour mettre la sélection en gras ou retirer le gras quand il couvre la majorité des mots sélectionnés.
+
 <a id="de-pistes-audio-arc-b-2026-12-01"></a>
 # Correctif 3.5.0.20 (1er décembre 2026)
 * Ajout de trois pistes audio dans [Arc B : Bienvenue en Barovie](../Act%20I%20-%20Into%20the%20Mists/Arc%20B%20-%20Welcome%20to%20Barovia.md) : à la sortie des bois de Svalich, à la barricade et sur la place du village.
