@@ -86,7 +86,7 @@ Si les joueurs s'éloignent ensuite du cadavre de <a href="../Appendices/Non-Pla
 
 Les joueurs sortent des bois de Svalich après avoir parcouru 2 km en vingt minutes depuis le cadavre de <a href="../Appendices/Non-Player%20Characters.md#pnj-dalvan-olensky">Dalvan</a>. À leur arrivée, lisez :
 
-<p><audio src="../audio/Valée.mp3" title="Valée"></audio></p>
+<p><audio src="../audio/Vallée.mp3" title="Vallée"></audio></p>
 
 ![[Arc_B-Welcome_to_Barovia_48e6360e_2.webp]]
 
