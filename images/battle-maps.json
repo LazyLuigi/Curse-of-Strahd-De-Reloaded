@@ -215,14 +215,14 @@
     "penombre": 0.0,
     "joueurs": [
       [14, 15],
-      [20, 14],
-      [19, 15],
-      [17, 15],
+      [21, 15],
+      [19, 16],
+      [17, 16],
       [22, 12]
     ],
     "pions": [
       {"camp": "ennemi", "nom": "Vi", "col": 19, "row": 12, "pv": 4, "ca": 10, "init": 0, "vitesse": 9.0},
-      {"camp": "ennemi", "nom": "Vi", "col": 14, "row": 12, "pv": 4, "ca": 10, "init": 0, "vitesse": 9.0},
+      {"camp": "ennemi", "nom": "Vi", "col": 14, "row": 13, "pv": 4, "ca": 10, "init": 0, "vitesse": 9.0},
       {"camp": "ennemi", "nom": "Vi", "col": 16, "row": 13, "pv": 4, "ca": 10, "init": 0, "vitesse": 9.0},
       {"camp": "ennemi", "nom": "Vi", "col": 17, "row": 13, "pv": 4, "ca": 10, "init": 0, "vitesse": 9.0},
       {"camp": "ennemi", "nom": "Vi", "col": 10, "row": 11, "pv": 4, "ca": 10, "init": 0, "vitesse": 9.0},
@@ -234,6 +234,11 @@
       {"camp": "ennemi", "nom": "Vi", "col": 9, "row": 13, "pv": 4, "ca": 10, "init": 0, "vitesse": 9.0},
       {"camp": "pnj", "nom": "Ireena", "col": 17, "row": 10, "pv": 14, "ca": 15, "init": 1, "vitesse": 9.0},
       {"camp": "pnj", "nom": "Kolyan", "col": 16, "row": 10, "pv": 5, "ca": 9, "init": 0, "vitesse": 9.0}
+    ],
+    "obstacles": [
+      {"nom": "Obstacle 1", "vue": false, "difficile": true, "pts": [[353, 522], [719, 554], [807, 530], [861, 467], [850, 286], [868, 249], [889, 467], [852, 551], [798, 589], [646, 592], [421, 572], [325, 554]]},
+      {"nom": "Obstacle 2", "vue": false, "difficile": true, "pts": [[813, 907], [787, 861], [720, 825], [534, 800], [531, 763], [688, 768], [777, 803], [832, 850], [845, 904]]},
+      {"nom": "Obstacle 3", "vue": false, "difficile": true, "pts": [[398, 737], [285, 663], [4, 665], [2, 620], [247, 605], [341, 634], [430, 719]]}
     ],
     "grilleStyle": {"visible": false, "nettete": 22, "couleur": "#ffffff", "epaisseur": 1.0},
     "murs": {"format": "deflate", "empreinte": "34ca6c6d", "e": {"auto": false, "tolerance": 20, "taille": 16, "boites": [], "exclus": []}, "detecte": "7cEBDQAAAMKg909tDjegAAAAAAAAAAAAAACARwM=", "ajouts": "7cEBDQAAAMKg909tDjegAAAAAAAAAAAAAACARwM=", "retraits": "7cEBDQAAAMKg909tDjegAAAAAAAAAAAAAACARwM="}
@@ -263,13 +268,16 @@
       {"camp": "ennemi", "nom": "goule", "col": 22, "row": 13, "pv": 22, "cache": true, "ca": 12, "init": 2, "vitesse": 9.0},
       {"camp": "ennemi", "nom": "Necrophage", "col": 28, "row": 9, "pv": 45, "cache": true, "ca": 14, "init": 2, "vitesse": 9.0},
       {"camp": "ennemi", "nom": "Propagateur", "col": 7, "row": 1, "pv": 130, "cache": true, "ca": 10, "init": 0, "vitesse": 9.0},
-      {"camp": "pnj", "nom": "Bildarth", "col": 7, "row": 11},
-      {"camp": "pnj", "nom": "Parriwimple", "col": 7, "row": 8, "pv": 67, "ca": 13, "init": 1, "vitesse": 9.0}
+      {"camp": "pnj", "nom": "Bildarth", "col": 8, "row": 12},
+      {"camp": "pnj", "nom": "Parriwimple", "col": 8, "row": 7, "pv": 67, "ca": 13, "init": 1, "vitesse": 9.0}
+    ],
+    "obstacles": [
+      {"nom": "Obstacle 1", "vue": false, "difficile": true, "pts": [[325, 771], [804, 850], [834, 890], [314, 797]]},
+      {"nom": "Obstacle 2", "vue": false, "difficile": true, "pts": [[298, 271], [470, 362], [499, 549], [428, 764], [341, 764], [427, 559], [415, 381], [275, 307]]}
     ],
     "grilleStyle": {"visible": true, "nettete": 22, "couleur": "#ffffff", "epaisseur": 1.0},
     "murs": {"format": "deflate", "empreinte": "75172dc5", "e": {"auto": false, "tolerance": 20, "taille": 16, "boites": [], "exclus": []}, "detecte": "7cExAQAAAMKg9U9tDQ+gAAAAAAAAAAAAAACAdwM=", "ajouts": "7cExAQAAAMKg9U9tDQ+gAAAAAAAAAAAAAACAdwM=", "retraits": "7cExAQAAAMKg9U9tDQ+gAAAAAAAAAAAAAACAdwM="},
     "notes": [
-      {"id": "n1796129460658", "x": 179, "y": 1024, "texte": "Bouteilles enflamées"},
       {"id": "n1796129557167", "x": 805, "y": 266, "texte": "Vague 1"},
       {"id": "n1796129563084", "x": 1024, "y": 311, "texte": "Vague 2 (round 3)"},
       {"id": "n1796129572813", "x": 1277, "y": 417, "texte": "Vague3 (round 7)"},
@@ -280,9 +288,7 @@
       {"id": "l1795704930250", "x": 434, "y": 518, "vive": 2.0, "faible": 9.0, "teinte": "chaude"},
       {"id": "l1795704931448", "x": 406, "y": 741, "vive": 2.0, "faible": 9.0, "teinte": "chaude"},
       {"id": "l1795704932796", "x": 126, "y": 331, "vive": 2.0, "faible": 1.0, "teinte": "chaude"},
-      {"id": "l1795705191342", "x": 8, "y": 570, "vive": 0.0, "faible": 8.0, "teinte": "chaude"},
-      {"id": "l1796129403034", "x": 135, "y": 1076, "vive": 2.0, "faible": 2.0, "teinte": "chaude"},
-      {"id": "l1796129411297", "x": 224, "y": 1081, "vive": 2.0, "faible": 2.0, "teinte": "chaude"}
+      {"id": "l1795705191342", "x": 8, "y": 570, "vive": 0.0, "faible": 8.0, "teinte": "chaude"}
     ]
   },
   "images/Act I - Into the Mists/Arc B - Welcome to Barovia/Town-Square_4k_NoGrid_30x20_136PPI_Gloom_Fog_BattleMap_30x20.jpg": {
@@ -293,9 +299,9 @@
     "joueurs": [
       [22, 18],
       [23, 16],
-      [18, 14],
-      [21, 16],
-      [21, 14]
+      [20, 15],
+      [22, 17],
+      [21, 16]
     ],
     "pions": [
       {"camp": "ennemi", "nom": "Propagateur", "col": 3, "row": 9, "pv": 78, "ca": 10, "init": 0, "vitesse": 9.0},
@@ -303,6 +309,19 @@
       {"camp": "objet", "nom": "Enfants", "col": 25, "row": 12, "couleur": 0},
       {"camp": "objet", "nom": "Vieux", "col": 22, "row": 11, "couleur": 1},
       {"camp": "objet", "nom": "Malades", "col": 23, "row": 9, "couleur": 2}
+    ],
+    "obstacles": [
+      {"nom": "Obstacle 1", "vue": false, "difficile": true, "pts": [[956, 338], [950, 463], [875, 500], [581, 493], [581, 534], [899, 547], [1002, 480], [981, 288]]},
+      {"nom": "Obstacle 2", "vue": false, "difficile": true, "pts": [[947, 835], [915, 793], [748, 746], [730, 703], [891, 736], [958, 781], [991, 840]]},
+      {"nom": "Obstacle 3", "vue": false, "difficile": true, "pts": [[662, 682], [536, 590], [253, 610], [296, 642], [527, 638], [631, 696]]},
+      {"nom": "Obstacle 4", "vue": false, "difficile": true, "pts": [[1006, 376], [1065, 356], [1080, 570], [896, 583]]},
+      {"nom": "Obstacle 5", "vue": false, "difficile": true, "pts": [[544, 447], [433, 504], [365, 436], [429, 412]]},
+      {"nom": "Obstacle 6", "vue": false, "difficile": true, "pts": [[1206, 316], [1084, 321], [1079, 399], [1145, 414]]},
+      {"nom": "Obstacle 7", "vue": false, "difficile": true, "pts": [[888, 4], [903, 23], [891, 131], [747, 109], [771, 7]]},
+      {"nom": "Obstacle 8", "vue": false, "difficile": true, "pts": [[23, 467], [147, 519], [110, 640], [8, 631]]},
+      {"nom": "Obstacle 9", "vue": false, "difficile": true, "pts": [[219, 464], [324, 501], [268, 557], [171, 525]]},
+      {"nom": "Obstacle 10", "vue": true, "difficile": true, "pts": [[874, 713], [932, 672], [850, 633], [734, 669], [750, 696]]},
+      {"nom": "Obstacle 11", "vue": true, "difficile": true, "pts": [[1153, 788], [1265, 785], [1268, 705], [1134, 716]]}
     ],
     "grilleStyle": {"visible": false, "nettete": 22, "couleur": "#ffffff", "epaisseur": 1.0},
     "murs": {"format": "deflate", "empreinte": "75172dc5", "e": {"auto": false, "tolerance": 20, "taille": 16, "boites": [], "exclus": []}, "detecte": "7cExAQAAAMKg9U9tDQ+gAAAAAAAAAAAAAACAdwM=", "ajouts": "7cExAQAAAMKg9U9tDQ+gAAAAAAAAAAAAAACAdwM=", "retraits": "7cExAQAAAMKg9U9tDQ+gAAAAAAAAAAAAAACAdwM="},

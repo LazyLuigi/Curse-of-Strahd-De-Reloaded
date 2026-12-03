@@ -196,6 +196,8 @@ Les jouets abandonnés sont anciens et témoignent de nombreux raccommodages et 
 
 Outre son contenu habituel, l’armoire de l’est renferme cinq carreaux d’arbalète argentés mêlés aux soixante autres carreaux. L’armoire nord contient également une broderie enfantine encadrée, représentant un garçon et une fille tenant les mains d’une jeune femme, accompagnés des mots maladroitement cousus POUR MADEMOISELLE <a href="../Appendices/Non-Player%20Characters.md#de-klara">KLARA</a>. Le visage de la jeune femme a été lacéré et découpé.
 
+![[Arc_A_5a5d061c819947a7a69fef615cd2316f.webp]]
+
 Dès que plus aucun joueur ne les regarde, les trois loups empaillés se déplacent. Lorsque les joueurs les observent de nouveau, le grand loup gris se tient à côté du petit loup brun, et le premier loup gris s’est tourné vers les autres en montrant les crocs.
 
 Un joueur réussissant un test d’Intelligence (Nature) DD 12 peut identifier le grand loup gris comme un mâle et les deux autres comme des femelles.

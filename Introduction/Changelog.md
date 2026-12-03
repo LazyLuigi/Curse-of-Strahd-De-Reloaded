@@ -1,5 +1,11 @@
 Les versions 3.0 et suivantes décrivent les travaux de **Curse of Strahd De-Reloaded**, par **LazyLuigi**. Le journal original de **DragnaCarta**, traduit en français, est conservé ensuite sans modification de ses dates.
 
+<a id="de-broderie-klara-2026-12-03"></a>
+# Correctif 3.5.0.26 (3 décembre 2026)
+* Ajout d’une illustration de la broderie de mademoiselle Klara dans [Arc A : S’échapper de la Maison de la Mort](../Act%20I%20-%20Into%20the%20Mists/Arc%20A%20-%20Escape%20From%20Death%20House.md).
+* Mise en gras des passages clés et retouche de quelques répliques dans [Arc B : Bienvenue en Barovie](../Act%20I%20-%20Into%20the%20Mists/Arc%20B%20-%20Welcome%20to%20Barovia.md).
+* Retouche de trois cartes de combat de l’arc B, dont la barricade orientale et la place du village.
+
 <a id="de-songe-de-markovia-2026-12-03"></a>
 # Correctif 3.5.0.25 (3 décembre 2026)
 * Remplacement de la séance de spiritisme de [Arc K : L’abbaye déchue](../Act%20III%20-%20The%20Broken%20Land/Arc%20K%20-%20The%20Fallen%20Abbey.md) par une fresque à dégager avec Ezmerelda, illustrée, puis un songe où sainte Markovia répond aux questions des joueurs.
