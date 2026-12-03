@@ -1,5 +1,12 @@
 Les versions 3.0 et suivantes décrivent les travaux de **Curse of Strahd De-Reloaded**, par **LazyLuigi**. Le journal original de **DragnaCarta**, traduit en français, est conservé ensuite sans modification de ses dates.
 
+<a id="de-songe-de-markovia-2026-12-03"></a>
+# Correctif 3.5.0.25 (3 décembre 2026)
+* Remplacement de la séance de spiritisme de [Arc K : L’abbaye déchue](../Act%20III%20-%20The%20Broken%20Land/Arc%20K%20-%20The%20Fallen%20Abbey.md) par une fresque à dégager avec Ezmerelda, illustrée, puis un songe où sainte Markovia répond aux questions des joueurs.
+* Remplacement de la carte de la Bergère par l’auréole d’or de sainte Markovia dans [Arc Q : Un phare éclatant](../Act%20III%20-%20The%20Broken%20Land/Arc%20Q%20-%20A%20Shining%20Beacon.md).
+* Dans [Arc S : Une épée de lumière solaire](../Act%20IV%20-%20Secrets%20of%20the%20Ancient/Arc%20S%20-%20A%20Sword%20of%20Sunlight.md), les âmes qui peuvent habiter l’*Épée solaire* viennent d’elles-mêmes dans les songes de son porteur, sans séance ni rituel.
+* Ajout du portrait de sainte Markovia en robe blanche et de sa forme « la croisée », et de l’auréole sur le portrait d’Ithuriel restauré.
+
 <a id="de-ismark-le-moindre-2026-12-01"></a>
 # Correctif 3.5.0.24 (1er décembre 2026)
 * Renommage du surnom moqueur d’Ismark Kolyanovich : « Ismark le Petit » devient « Ismark le Moindre ».
