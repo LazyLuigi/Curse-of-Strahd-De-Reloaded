@@ -1,5 +1,12 @@
 Les versions 3.0 et suivantes décrivent les travaux de **Curse of Strahd De-Reloaded**, par **LazyLuigi**. Le journal original de **DragnaCarta**, traduit en français, est conservé ensuite sans modification de ses dates.
 
+<a id="de-voix-arc-b-obscurite-2026-12-04"></a>
+# Correctif 3.5.0.28 (4 décembre 2026)
+* Ajout de cinq pistes audio dans [Arc B : Bienvenue en Barovie](../Act%20I%20-%20Into%20the%20Mists/Arc%20B%20-%20Welcome%20to%20Barovia.md) : l’extrait du guide de Van Richten, l’arrivée de Rahadin, sa proclamation, la dispute d’Ireena et d’Ismark, et la demande d’Ismark au matin.
+* Ajout d’une illustration du matin à la demeure du bourgmestre et mise en gras de l’heure du départ d’Ireena dans le même arc.
+* Retouche des obstacles de la carte de combat de la place du village.
+* Sur la table de jeu du lecteur, un ennemi, un PNJ ou un objet est caché aux joueurs quand l’obscurité atteint 80 % à sa place, sauf s’il est dans la vision dans le noir d’un joueur, quel que soit le nombre de joueurs.
+
 <a id="de-sans-spiritisme-lot-2-2026-12-04"></a>
 # Correctif 3.5.0.27 (4 décembre 2026)
 * Le *Talisman des échos* de Van Richten ne fait plus parler les morts : il fait rejouer leurs derniers souvenirs sous les yeux de tous, dont ceux de Yan dans [Arc E : La Vistana disparue](../Act%20II%20-%20The%20Shadowed%20Town/Arc%20E%20-%20The%20Missing%20Vistana.md).

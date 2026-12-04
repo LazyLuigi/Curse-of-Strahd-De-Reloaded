@@ -320,8 +320,8 @@
       {"nom": "Obstacle 7", "vue": false, "difficile": true, "pts": [[888, 4], [903, 23], [891, 131], [747, 109], [771, 7]]},
       {"nom": "Obstacle 8", "vue": false, "difficile": true, "pts": [[23, 467], [147, 519], [110, 640], [8, 631]]},
       {"nom": "Obstacle 9", "vue": false, "difficile": true, "pts": [[219, 464], [324, 501], [268, 557], [171, 525]]},
-      {"nom": "Obstacle 10", "vue": true, "difficile": true, "pts": [[874, 713], [932, 672], [850, 633], [734, 669], [750, 696]]},
-      {"nom": "Obstacle 11", "vue": true, "difficile": true, "pts": [[1153, 788], [1265, 785], [1268, 705], [1134, 716]]}
+      {"nom": "Obstacle 10", "vue": false, "difficile": true, "pts": [[874, 713], [932, 672], [850, 633], [734, 669], [750, 696]]},
+      {"nom": "Obstacle 11", "vue": false, "difficile": true, "pts": [[1153, 788], [1265, 785], [1268, 705], [1134, 716]]}
     ],
     "grilleStyle": {"visible": false, "nettete": 22, "couleur": "#ffffff", "epaisseur": 1.0},
     "murs": {"format": "deflate", "empreinte": "75172dc5", "e": {"auto": false, "tolerance": 20, "taille": 16, "boites": [], "exclus": []}, "detecte": "7cExAQAAAMKg9U9tDQ+gAAAAAAAAAAAAAACAdwM=", "ajouts": "7cExAQAAAMKg9U9tDQ+gAAAAAAAAAAAAAACAdwM=", "retraits": "7cExAQAAAMKg9U9tDQ+gAAAAAAAAAAAAAACAdwM="},

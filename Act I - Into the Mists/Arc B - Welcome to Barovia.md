@@ -427,6 +427,8 @@ Si les joueurs l'interrogent sur ses parents, <a href="../Appendices/Non-Player%
 
 En explorant leurs chambres, un joueur découvre sur une table de nuit près du lit une page déchirée du *Guide des vampires de <a href="../Appendices/Non-Player%20Characters.md#en-dr-rudolph-van-richten">Van Richten</a>*, du <a href="../Appendices/Non-Player%20Characters.md#en-dr-rudolph-van-richten">Dr Rudolph van Richten</a>. Cet extrait de la préface, arraché par <a href="../Appendices/Non-Player%20Characters.md#en-dr-rudolph-van-richten">Van Richten</a> au <a href="https://www.aidedd.org/regles/equipement/materiel/">livre</a> de <a href="../Appendices/Non-Player%20Characters.md#en-doru">Doru</a> pendant une violente dispute, dit ceci :
 
+<p><audio src="../audio/Extrait-VanRichten.mp3" title="Extrait-VanRichten"></audio></p>
+
 ![[Arc_B-Welcome_to_Barovia_be1d0823.webp]]
 
 <div class="description">
@@ -658,6 +660,8 @@ Le propagateur de peste commence à 36 m du centre de la place et bénéficie de
 ### La proclamation de Rahadin
 Peu après la victoire sur le propagateur de peste, un cavalier solitaire flanqué de douze **<a href="https://www.aidedd.org/dnd/monstres.php?vf=zombi">zombis</a> <a href="../Appendices/Bestiary.md#en-zombie"><sup>fiche</sup></a>** approche de la place par l'ouest. Lisez :
 
+<p><audio src="../audio/Rahadin.mp3" title="Rahadin"></audio></p>
+
 ![[Arc_B-Welcome_to_Barovia_23b1ccbd.webp]]
 
 <div class="description">
@@ -667,6 +671,8 @@ Peu après la victoire sur le propagateur de peste, un cavalier solitaire flanqu
 </div>
 
 C'est <a href="../Appendices/Non-Player%20Characters.md#en-rahadin">Rahadin</a>, monté sur sa *<a href="https://www.aidedd.org/dnd/sorts.php?vf=monture-fantome">Monture fantôme</a>*. Arrivé au bord de la place, il s'arrête, tire un parchemin de sa cape et le déroule. Si personne ne l'interrompt, il en entame la lecture, sa voix sonore portant sur toute la place :
+
+<p><audio src="../audio/discours.mp3" title="discours"></audio></p>
 
 <div class="description">
 <p>« Il y a cent sept jours, ce peuple s'est illégalement rebellé contre <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-strahd-von-zarovich">Strahd von Zarovich</a>, comte de Barovie, maître du château Ravenloft et protecteur des monts Balinok. Pour cet acte de trahison, cette localité a reçu un juste châtiment, afin que ses habitants mesurent le poids de leur défiance.</p>
@@ -861,6 +867,8 @@ Une fois les deux enfants suffisamment réconfortés, <a href="../Appendices/Non
 
 Ils peuvent écouter cette conversation en réussissant un test de Dextérité (Discrétion) DD 13 ou de Sagesse (Perception) DD 15. Lisez :
 
+<p><audio src="../audio/Dispute.mp3" title="Dispute"></audio></p>
+
 <div class="description">
 <p>Les murmures de la pièce voisine sont presque indistincts, couverts par les gémissements sourds de la vieille charpente. Mais en tendant l'oreille, vous distinguez peu à peu les paroles du frère et de la sœur.</p>
 <p>La voix d'<a href="../Appendices/Non-Player%20Characters.md#en-ireena-kolyana">Ireena</a>, aiguë d'indignation, perce le silence. « Tu n'as pas le droit, <a href="../Appendices/Non-Player%20Characters.md#en-ismark-kolyanovich">Ismark</a>. Tu ne peux pas décider de m'envoyer ailleurs comme si j'étais un embarras ! Je suis l'enfant de père tout autant que toi, et notre peuple a besoin de moi pour reconstruire. Toi aussi, tu as besoin de moi ! »</p>
@@ -888,7 +896,11 @@ En retournant dans sa chambre, le joueur aperçoit deux **<a href="https://www.a
 ### Le matin à la demeure
 Le repos des joueurs se déroule sans incident. À leur réveil, le lendemain peu avant l'aube, le corps du bourgmestre est étendu dans un cercueil au salon, comme indiqué dans <span class="citation">E4. Demeure du bourgmestre (p. 44)</span>. <a href="../Appendices/Non-Player%20Characters.md#en-ismark-kolyanovich">Ismark</a> et <a href="../Appendices/Non-Player%20Characters.md#en-ireena-kolyana">Ireena</a> boivent tranquillement du thé dans la salle à manger.
 
+![[Arc_B_c3ea9d62d1b7496ab0f9cfeee922973f.webp]]
+
 Lorsque les joueurs descendent au niveau principal, <a href="../Appendices/Non-Player%20Characters.md#en-ireena-kolyana">Ireena</a> les salue et insiste pour leur préparer des bols de bouillie au lait de chèvre et de la camomille. Pendant qu'elle s'affaire en cuisine, <a href="../Appendices/Non-Player%20Characters.md#en-ismark-kolyanovich">Ismark</a> leur demande trois services, avec gravité et regret.
+
+<p><audio src="../audio/Demande-Ismark.mp3" title="Demande-Ismark"></audio></p>
 
 ***Escorter Ireena.*** <a href="../Appendices/Non-Player%20Characters.md#en-ismark-kolyanovich">Ismark</a> remarque d'abord à voix basse qu'<a href="../Appendices/Non-Player%20Characters.md#en-ireena-kolyana">Ireena</a> semble être devenue une cible pour le Djavo comme pour les villageois. Il ne croit plus qu'elle soit en sécurité au village, directement sous l'ombre du château Ravenloft.
 
@@ -1183,7 +1195,7 @@ L'enterrement terminé, les <a href="https://www.aidedd.org/dnd/monstres.php?vf=
 > Tous les <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-barovians">Baroviens</a> savent que l'abbaye Sainte-Markovia se trouve au village de Krezk. En dehors de Krezk, la plupart ignorent si elle fonctionne encore, mais les rumeurs disent que <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-strahd-von-zarovich">Strahd</a> l'a détruite depuis longtemps, ne laissant que des <a href="https://www.aidedd.org/dnd/monstres.php?vf=fantome">fantômes</a> <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-dnd-ghost-monstre"><sup>fiche</sup></a> hanter ses salles. Quelques <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-vallakians">Vallakiens</a>, dont le <a href="../Appendices/Non-Player%20Characters.md#en-father-lucian-petrovich">père Lucian Petrovich</a> de l'église Saint-Andral, savent qu'elle a rouvert il y a plus d'un siècle. En revanche, personne hors de Krezk ne sait que l'abbé actuel est celui-là même qui l'a rouverte il y a plus de cent ans.
 <a id="en-return-to-the-mansion" data-traduction="ancre"></a>
 ### Retour à la demeure
-Lorsque les joueurs reviennent après l'enterrement, <a href="../Appendices/Non-Player%20Characters.md#en-ismark-kolyanovich">Ismark</a> leur prépare trois jours de rations dans des <a href="https://www.aidedd.org/regles/equipement/materiel/">sacs</a> de toile pour le voyage. Pendant ce temps, <a href="../Appendices/Non-Player%20Characters.md#en-ireena-kolyana">Ireena</a> annonce qu'elle sera prête à partir à midi. D'ici là, ils peuvent explorer le village, faire leurs achats au bazar de <a href="../Appendices/Non-Player%20Characters.md#pnj-bildrath-cantemir">Bildrath</a> ou passer le temps autrement.
+Lorsque les joueurs reviennent après l'enterrement, <a href="../Appendices/Non-Player%20Characters.md#en-ismark-kolyanovich">Ismark</a> leur prépare trois jours de rations dans des <a href="https://www.aidedd.org/regles/equipement/materiel/">sacs</a> de toile pour le voyage. Pendant ce temps, <a href="../Appendices/Non-Player%20Characters.md#en-ireena-kolyana">Ireena</a> annonce qu'elle sera prête à **partir à midi**. D'ici là, ils peuvent explorer le village, faire leurs achats au bazar de <a href="../Appendices/Non-Player%20Characters.md#pnj-bildrath-cantemir">Bildrath</a> ou passer le temps autrement.
 
 En préparant les rations, <a href="../Appendices/Non-Player%20Characters.md#en-ismark-kolyanovich">Ismark</a> peut leur apprendre ceci :
 
