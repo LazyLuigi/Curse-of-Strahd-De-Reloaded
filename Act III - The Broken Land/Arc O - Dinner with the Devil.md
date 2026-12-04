@@ -1052,8 +1052,8 @@ Si un joueur fouille dans le placard, lisez :
 
 Le cadavre est celui d’une femme petite, aux cheveux bruns et aux taches de rousseur. Elle porte une simple robe de laine blanche et un tablier. Un joueur qui inspecte le corps découvre deux marques de perforation au cou.
 
-> [!info]+ **Communication avec les morts**
-> Les joueurs qui lancent *<a href="https://www.aidedd.org/dnd/sorts.php?vf=communication-avec-les-morts">communication avec les morts</a>* sur le cadavre de <a href="../Appendices/Non-Player%20Characters.md#en-varushka">Varushka</a> peuvent apprendre les mêmes informations que dans <a href="#en-o8e-the-fifth-level">O8e. Le cinquième niveau</a>. Le cadavre de <a href="../Appendices/Non-Player%20Characters.md#en-varushka">Varushka</a> peut également raconter qu'elle s'est suicidée par pendaison lorsqu'elle a compris que <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-strahd-von-zarovich">Strahd</a> ne la laisserait jamais libre.
+> [!info]+ **Le Talisman des échos**
+> Si les joueurs utilisent le *<a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-campagne-talisman-of-echoes">Talisman des échos</a>* de <a href="../Appendices/Non-Player%20Characters.md#en-dr-rudolph-van-richten">Van Richten</a> (voir [Arc E : La Vistana disparue](../Act%20II%20-%20The%20Shadowed%20Town/Arc%20E%20-%20The%20Missing%20Vistana.md)) sur le cadavre de <a href="../Appendices/Non-Player%20Characters.md#en-varushka">Varushka</a>, ses souvenirs leur apprennent les mêmes informations que dans <a href="#en-o8e-the-fifth-level">O8e. Le cinquième niveau</a>. Ils montrent aussi qu'elle s'est pendue elle-même, lorsqu'elle a compris que <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-strahd-von-zarovich">Strahd</a> ne la laisserait jamais libre.
 
 Un joueur qui monte par la trappe apparaît dans <span class="citation">K47. Portrait de <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-strahd-von-zarovich">Strahd</a> (p. 68)</span> sur <a href="#en-o8b-the-second-level">O8b. Le deuxième niveau</a>.
 

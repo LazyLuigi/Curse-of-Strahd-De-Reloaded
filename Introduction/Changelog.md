@@ -1,5 +1,12 @@
 Les versions 3.0 et suivantes décrivent les travaux de **Curse of Strahd De-Reloaded**, par **LazyLuigi**. Le journal original de **DragnaCarta**, traduit en français, est conservé ensuite sans modification de ses dates.
 
+<a id="de-sans-spiritisme-lot-2-2026-12-04"></a>
+# Correctif 3.5.0.27 (4 décembre 2026)
+* Le *Talisman des échos* de Van Richten ne fait plus parler les morts : il fait rejouer leurs derniers souvenirs sous les yeux de tous, dont ceux de Yan dans [Arc E : La Vistana disparue](../Act%20II%20-%20The%20Shadowed%20Town/Arc%20E%20-%20The%20Missing%20Vistana.md).
+* Les souvenirs du cadavre de Varushka passent par ce talisman dans [Arc O : Dîner avec le Djavo](../Act%20III%20-%20The%20Broken%20Land/Arc%20O%20-%20Dinner%20with%20the%20Devil.md).
+* Le sang versé au cairn de Kavan devient une offrande de vie dans [Arc J : La gemme volée](../Act%20III%20-%20The%20Broken%20Land/Arc%20J%20-%20The%20Stolen%20Gem.md) : Kavan sort de lui-même de la brume.
+* Les joueurs réveillent l’esprit d’Argynvost au lieu de l’invoquer dans [Arc M : Le manoir du dragon](../Act%20III%20-%20The%20Broken%20Land/Arc%20M%20-%20The%20Dragon%27s%20Manor.md).
+
 <a id="de-broderie-klara-2026-12-03"></a>
 # Correctif 3.5.0.26 (3 décembre 2026)
 * Ajout d’une illustration de la broderie de mademoiselle Klara dans [Arc A : S’échapper de la Maison de la Mort](../Act%20I%20-%20Into%20the%20Mists/Arc%20A%20-%20Escape%20From%20Death%20House.md).
