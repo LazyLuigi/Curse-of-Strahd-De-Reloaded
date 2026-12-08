@@ -43,11 +43,15 @@ Pendant le trajet, lisez :
 <div class="description"><p>Vous quittez le village silencieux de Barovie, le brouillard rampant autour de vos pieds tandis que vous empruntez la vieille route de Svalich. De chaque côté de la route, une mer de hautes herbes vert pâle s’étend jusqu’aux rives de l’Ivlis. Au-dessus de vous, le ciel est d’un gris terne ; les nuages lourds promettent de la pluie.</p>
 <p>Vous apercevez bientôt au loin le vieux pont de pierre voûté qui enjambe la rivière d’un bleu limpide. Après l’avoir traversé, vous suivez une route boueuse qui serpente entre les arbres. L’air est chargé d’odeurs de terre humide et de feuilles en décomposition ; les arbres se resserrent autour de vous, projetant des ombres profondes qui strient la route de sombres entailles.</p></div>
 
+![[Arc_C_a7de6e6b3f814a2fa041aa530ce603e3.webp]]
+
 Les joueurs dont la Sagesse (Perception) passive atteint 16 ou plus entendent un bruissement et voient une silhouette accroupie dans les sous-bois brumeux. Sinon, les joueurs entendent simplement une voix étouffée par le brouillard les interpeller : « Qui va là ? Présentez-vous. »
 
 La voix appartient à <a href="../Appendices/Non-Player%20Characters.md#pnj-kereza">Kereza</a>, une **éclaireuse** barovienne bourrue, accompagnée de <a href="../Appendices/Non-Player%20Characters.md#pnj-korga">Korga</a>, un **<a href="https://www.aidedd.org/dnd/monstres.php?vf=eclaireur">éclaireur</a> <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-dnd-scout-monstre"><sup>fiche</sup></a>** à la voix douce que les joueurs ont déjà rencontré dans [Arc B : Bienvenue en Barovie](Arc%20B%20-%20Welcome%20to%20Barovia.md). Après s’être assurés que les joueurs n’emmènent pas <a href="../Appendices/Non-Player%20Characters.md#en-ireena-kolyana">Ireena</a> contre sa volonté, les <a href="https://www.aidedd.org/dnd/monstres.php?vf=eclaireur">éclaireurs</a> les avertissent que les espions de <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-strahd-von-zarovich">Strahd</a> abondent dans les bois de Svalich : <a href="https://www.aidedd.org/dnd/monstres.php?vf=loup">loups</a> <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-dnd-wolf-monstre"><sup>fiche</sup></a>, <a href="https://www.aidedd.org/dnd/monstres.php?vf=chauve-souris">chauves-souris</a> <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-dnd-bat-monstre"><sup>fiche</sup></a> et parfois même les arbres. (Si on les interroge à ce sujet, ils décrivent des lianes, de jeunes arbres et des fourrés de ronces animés qui parcourent les bois avec des intentions hostiles.)
 
 Si [Ireena](../Appendices/Non-Player%20Characters.md#en-ireena-kolyana) accompagne les joueurs, elle peut les aider à rassurer les <a href="https://www.aidedd.org/dnd/monstres.php?vf=eclaireur">éclaireurs</a>, qui la reconnaissent et la saluent avec un respect discret. Ils s’étonnent de la voir quitter le village, mais conviennent que Vallaki est probablement plus sûre que Barovie, à condition bien sûr qu’elle puisse y arriver saine et sauve. (<a href="../Appendices/Non-Player%20Characters.md#en-ireena-kolyana">Ireena</a> insiste cependant obstinément sur le caractère diplomatique et humanitaire de son voyage : les joueurs sont son escorte et ses gardes du corps.)
+
+![[Arc_C_2e5c9ad9c8dc460b8c20c7a89ed1a8d1.webp]]
 
 Les <a href="https://www.aidedd.org/dnd/monstres.php?vf=eclaireur">éclaireurs</a> cherchent la famille Lansten : deux parents et trois jeunes enfants, une fille et deux garçons, disparus pendant l’attaque des <a href="https://www.aidedd.org/dnd/monstres.php?vf=zombi">zombis</a> <a href="../Appendices/Bestiary.md#en-zombie"><sup>fiche</sup></a> contre le village et que personne n’a revus depuis. Après avoir demandé aux joueurs s’ils les ont aperçus en chemin, les <a href="https://www.aidedd.org/dnd/monstres.php?vf=eclaireur">éclaireurs</a> les avertissent de rester sur la route : des choses mortes et ténébreuses rôdent sous la cime des arbres. <a href="../Appendices/Non-Player%20Characters.md#pnj-kereza">Kereza</a> et <a href="../Appendices/Non-Player%20Characters.md#pnj-korga">Korga</a> prennent ensuite respectueusement congé.
 
@@ -72,6 +76,8 @@ Les cinq silhouettes sont des **<a href="https://www.aidedd.org/dnd/monstres.php
 ![[Arc_C-Into_the_Valley_dc6ad4c2.webp]]
 
 Les joueurs peuvent tenter d’attirer les <a href="https://www.aidedd.org/dnd/monstres.php?vf=zombi">zombis</a> hors de la clairière ; leur faible intelligence devrait rendre la manœuvre assez facile. Ils peuvent aussi leur tendre une embuscade pour les détruire tous.
+
+![[Arc_C_1bc4d7e342cb45c2925b07b4b0ba0d7f_BattleMap_40x30.webp]]
 
 > [!info]+ **Robustesse de la non-vie**
 > Remplacez le trait ***robustesse de la non-vie*** de chaque **<a href="https://www.aidedd.org/dnd/monstres.php?vf=zombi">zombi</a>** par le texte suivant :
@@ -99,6 +105,8 @@ Les joueurs voient un cocher assis sur le siège de conduite : le **<a href="htt
 > Les joueurs ne devraient guère avoir le temps de se cacher avant l’apparition du <a href="https://www.aidedd.org/regles/equipement/montures-et-marchandises/">carrosse</a>. S’ils tentent toutefois de s’enfuir dans les bois, les **<a href="https://www.aidedd.org/dnd/monstres.php?vf=loup-sanguinaire">loups sanguinaires</a> <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-dnd-dire-wolf-monstre"><sup>fiche</sup></a>** de <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-strahd-von-zarovich">Strahd</a>, un par joueur plus un pour <a href="../Appendices/Non-Player%20Characters.md#en-ireena-kolyana">Ireena</a>, surgissent du brouillard derrière eux et grondent en leur barrant la route.
 
 Le <a href="https://www.aidedd.org/regles/equipement/montures-et-marchandises/">carrosse</a> s’arrête. Lisez le texte suivant, en l’adaptant si <a href="../Appendices/Non-Player%20Characters.md#en-ireena-kolyana">Ireena</a> est absente et en marquant une brève pause après chaque paragraphe pour laisser aux joueurs le temps d’agir ou de réagir :
+
+<p><audio src="../audio/Meet-Strahd.mp3" title="Meet-Strahd"></audio></p>
 
 <div class="description"><p>Le cocher lâche les rênes, descend de son siège et ouvre la porte latérale du <a href="https://www.aidedd.org/regles/equipement/montures-et-marchandises/">carrosse</a> en s’inclinant profondément. Un instant passe, puis un homme en descend.</p>
 <p>Grand et décharné, il porte des atours dignes d’un aristocrate, voire d’un roi. Un manteau noir drape soigneusement ses épaules, attaché au cou par une broche rouge sang. Une <a href="https://www.aidedd.org/regles/equipement/armes/">épée longue</a> repose au fourreau à sa hanche ; sa garde polie luit dans la faible lumière. Sa tunique écarlate est ornée de motifs complexes et ses cheveux, impeccablement tirés en arrière, dessinent une pointe nette sur son front. </p><p>Ses yeux sont sombres. Lorsqu’il ajuste le rubis à son cou, vous remarquez que ses ongles forment de longues griffes élégantes. Vous vous apercevez alors seulement que sa peau est pâle, d’une pâleur surnaturelle, et que ses yeux brillent d’une faim profonde et intelligente.</p></div>
@@ -261,9 +269,10 @@ L’arrivée du <a href="https://www.aidedd.org/dnd/monstres.php?vf=corbeau">cor
 Le **<a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-campagne-greater-strix">strix majeur</a>** utilise le profil d’une **<a href="https://www.aidedd.org/dnd/monstres.php?vf=manticore">manticore</a> <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-dnd-manticore-monstre"><sup>fiche</sup></a>**, mais c’est un artificiel de taille Moyenne, vulnérable aux dégâts de feu. Son attaque de **_pointes caudales_** projette des dizaines de minuscules pointes argentées depuis ses ailes, au lieu de véritables pointes de queue.
 
 ![[Greater Strix.webp]]
-<span class="credit">« <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-campagne-greater-strix">Strix majeur</a> » par Caleb Cleveland. Soutenez-le sur <a href="https://patreon.com/calebisdrawing/">Patreon !</a></span>
 
 Le <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-campagne-greater-strix">strix majeur</a> est accompagné de deux **<a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-campagne-swarm-of-lesser-strix">nuées de strix mineurs</a>** (chacune utilise le profil d’une **<a href="https://www.aidedd.org/dnd/monstres.php?vf=nuee-de-corbeaux">nuée de corbeaux</a> <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-dnd-swarm-of-ravens-monstre"><sup>fiche</sup></a>**, avec une vulnérabilité aux dégâts de feu). Chaque <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-campagne-lesser-strix">strix mineur</a> est une « corneille » artificielle un peu plus grande qu’un corbeau, faite de toile de jute, de paille, de brindilles et de dents de pierre acérées.
+
+![[Arc_C_0d46d3c2514b4523ac36c5904ecb2435_BattleMap_32x24.webp]]
 
 > [!combat]- **Combat : Le strix**
 > **Difficulté du combat** : Éprouvante
@@ -382,6 +391,8 @@ Cette zone correspond pour l’essentiel à <span class="citation">G. Campement 
 
 À l’entrée du camp, les joueurs sont accueillis par <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-stanimir">Stanimir</a>, un vieux <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-vistana">Vistana</a> qui leur annonce que <a href="../Appendices/Non-Player%20Characters.md#en-madam-eva">madame Eva</a>, la cheffe du campement, les attend, et leur indique sa <a href="https://www.aidedd.org/regles/equipement/materiel/">tente</a>. Ce vieil homme jovial et haut en couleur, aux yeux pétillants, correspond pour l’essentiel à <span class="citation">Visiteurs mystérieux (p. 19)</span>. Il a toutefois préparé le sort *<a href="https://www.aidedd.org/dnd/sorts.php?vf=image-majeure">image majeure</a>* à la place de *<a href="https://www.aidedd.org/dnd/sorts.php?vf=toucher-du-vampire">toucher du vampire</a>*. Si les joueurs lui demandent ce que sont devenus les pillards capturés, il répond que la brume s’est chargée d’eux.
 
+![[Arc_C_2b5d69d15b54477eac994d8f6dada3e9.webp]]
+
 <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-stanimir">Stanimir</a> répond volontiers aux questions sur les <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-vistani">Vistani</a> et la Barovie, comme décrit dans <span class="citation">Savoir vistani (p. 27)</span>. Les seules exceptions concernent les <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-barovians">Baroviens</a> sans âme, qui n’existent pas, et le Vieux Broyeur d’os, qu’il ne mentionne pas. <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-stanimir">Stanimir</a> et les autres <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-vistani">Vistani</a> ignorent qu’un cercle de **<a href="https://www.aidedd.org/dnd/monstres.php?vf=guenaude-nocturne">guenaudes nocturnes</a> <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-dnd-night-hag-monstre"><sup>fiche</sup></a>** s’est récemment installé dans le vieux moulin à vent, qu’ils connaissent seulement comme le vieux moulin Durst. Les <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-vistani">Vistani</a> ne mentionnent pas non plus les malédictions vistani, qui relèvent de la simple superstition, et décrivent l’intérêt de <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-strahd-von-zarovich">Strahd</a> pour <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-tatyana-federovna">Tatyana</a> comme un « véritable désir » plutôt qu’un « véritable amour ».
 
 <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-stanimir">Stanimir</a> refuse toutefois de parler des affaires de <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-strahd-von-zarovich">Strahd</a> à l’étang de Tser. Il dit plutôt penser que <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-strahd-von-zarovich">Strahd</a> ne reviendra pas de sitôt et assure aux joueurs que rien de ce qui sera dit à <a href="../Appendices/Non-Player%20Characters.md#en-madam-eva">madame Eva</a> ne parviendra aux oreilles du <a href="https://www.aidedd.org/dnd/monstres.php?vf=vampire">vampire</a> <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-dnd-vampire-monstre"><sup>fiche</sup></a>.
@@ -427,11 +438,15 @@ Alors que les joueurs s’apprêtent à partir, <a href="../Appendices/Non-Playe
 <div class="description"><p><a href="../Appendices/Non-Player%20Characters.md#en-madam-eva">Madame Eva</a> parle dans un souffle sifflant, sa silhouette dansant dans la lueur vacillante des bougies. « Une ombre approche de ma tente : un serviteur solitaire des Ténèbres. Cette personne cherche à connaître votre avenir, des secrets que j’ai juré de ne révéler qu’à ceux qu’ils concernent. </p>
 <p>« Ne cherchez pas du regard, mon enfant, et ne vous empressez pas d’aller à sa rencontre. Si cette personne découvre vos véritables ambitions, tout risque d’être perdu. Ne révélez même pas que vous connaissez sa vraie nature : son maître saurait que je vous l’ai dit et sa colère s’abattrait sur nous tous. </p></div>
 
+![[Arc_C_1cc9f4580f8643af9245442c673b3a6b.webp]]
+
 <a id="en-c4c-vistani-hospitality" data-traduction="ancre"></a>
 ## C4c. L’hospitalité vistani
 En sortant de sa <a href="https://www.aidedd.org/regles/equipement/materiel/">tente</a>, les joueurs trouvent deux <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-vistani">Vistani</a> qui les attendent : <a href="../Appendices/Non-Player%20Characters.md#pnj-eliza">Eliza</a> et <a href="../Appendices/Non-Player%20Characters.md#pnj-arturi-radanavich">Arturi Radanavich</a>. <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-stanimir">Stanimir</a> les rejoint quelques instants plus tard.
 
 À moins que les joueurs n’interviennent, la conversation se déroule comme suit:
+
+![[Arc_C_2160265589074d1a93e0e98ef2c48688.webp]]
 
 * <a href="../Appendices/Non-Player%20Characters.md#pnj-eliza">Eliza</a> reconnaît aussitôt les joueurs et les salue avec entrain au campement de l’étang de Tser.
 * À l’approche de <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-stanimir">Stanimir</a>, <a href="../Appendices/Non-Player%20Characters.md#pnj-eliza">Eliza</a> claque la langue et lui reproche son manque d’hospitalité : les joueurs semblent avoir fait un long voyage.
@@ -489,6 +504,8 @@ Si les joueurs acceptent le défi, <a href="../Appendices/Non-Player%20Character
 * **<a href="../Appendices/Non-Player%20Characters.md#pnj-arturi-radanavich">Arturi</a>** mise un court manuscrit sur les <a href="https://www.aidedd.org/dnd/monstres.php?vf=loup-garou">loups-garous</a> <a href="../Appendices/Bestiary.md#en-werewolf"><sup>fiche</sup></a>, rédigé par le <a href="../Appendices/Non-Player%20Characters.md#en-dr-rudolph-van-richten">Dr Rudolph van Richten</a>.
 * **<a href="../Appendices/Non-Player%20Characters.md#en-ireena-kolyana">Ireena</a>** mise une barrette en bois peint en forme de tournesol qu’elle portait enfant.
 
+![[Arc_C_126c046636934f7a87191541b6ab66d2.webp]]
+
 Accordez aux joueurs quelques minutes loin de la table pour préparer leurs histoires avant le début du jeu.
 
 > [!info]+ ***Réactions au feu de camp***
@@ -533,13 +550,52 @@ Sinon, <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md
 ### L’histoire d’Eliza
 Après le récit de l’un des joueurs, <a href="../Appendices/Non-Player%20Characters.md#pnj-eliza">Eliza</a> raconte l’histoire suivante :
 
-<div class="description"><p>« On dit qu’en chaque <a href="https://www.aidedd.org/dnd/monstres.php?vf=corbeau">corbeau</a> <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-dnd-raven-monstre"><sup>fiche</sup></a> palpite une âme perdue, et que son chant raconte une histoire des temps anciens. Ils murmurent ; écoutez donc attentivement. »</p>
+<p><audio src="../audio/Eliza.mp3" title="Eliza"></audio></p>
+
+<div class="description"><p>« Dans chaque noir <a href="https://www.aidedd.org/dnd/monstres.php?vf=corbeau">corbeau</a> <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-dnd-raven-monstre"><sup>fiche</sup></a> dort une âme oubliée,<br>
+Aux douleurs d’autrefois à tout jamais liée.<br>
+Leurs chants content la gloire et les serments anciens ;<br>
+Écoutez leurs secrets : les morts ont leurs gardiens. »</p>
 <p>Elle inspire profondément. Lorsqu’elle reprend la parole, sa voix est douce, mélodieuse et étrangement inquiétante.</p>
-<p>« Chantez, <a href="https://www.aidedd.org/dnd/monstres.php?vf=corbeau">corbeaux</a>, la Barovie, née des brumes et baignée de crépuscule. Chantez <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-lugdana">Lugdana</a>, fidèle championne du <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-morninglord">Seigneur de l’Aube</a>, marquée par l’aurore, ennemie des ténèbres tapies dans les profondeurs. Le <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-campagne-holy-symbol-of-ravenkind">Symbole sacré du corbeau</a>, son radieux témoignage, phare de la foi inébranlable de la guerrière.</p>
-<p>« Chantez, <a href="https://www.aidedd.org/dnd/monstres.php?vf=corbeau">corbeaux</a>, l’ascension de <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-chernovog">Chernovog</a>, appelé Dieu vert et Seigneur démon sur la colline d’Antan. <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-lugdana">Lugdana</a>, cheveux gris, lasse des combats, son <a href="https://www.aidedd.org/regles/equipement/armes/">épée longue</a> et son <a href="https://www.aidedd.org/regles/equipement/armures/">bouclier</a> encore polis et prêts. Guidée dans les ombres jusqu’à la terre sacrée, elle affronta le démon dans une danse de tempête.</p>
-<p>« Chantez, <a href="https://www.aidedd.org/dnd/monstres.php?vf=corbeau">corbeaux</a>, l’ultime fureur de <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-lugdana">Lugdana</a>, le talisman du corbeau soudain embrasé de lumière. Le sort du combat qui bascule, le cri vaillant d’une héroïne, un dernier assaut porté par la grâce divine. Le Seigneur démon banni, la guerrière s’effondre : la plaie à son flanc est trop profonde.</p>
-<p>« Chantez, <a href="https://www.aidedd.org/dnd/monstres.php?vf=corbeau">corbeaux</a>, les derniers instants de lumière, une ombre descendant de la splendeur des cieux. Chantez l’ange au bec et aux plumes noires, l’ange du <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-morninglord">Seigneur de l’Aube</a> qui reprend son don. Le Symbole recouvré, tenu dans des serres de corbeau.</p>
-<p>« Chantez, <a href="https://www.aidedd.org/dnd/monstres.php?vf=corbeau">corbeaux</a> ; vous êtes les gardiens, les veilleurs, les conteurs d’histoires encore tues. Chantez, <a href="https://www.aidedd.org/dnd/monstres.php?vf=corbeau">corbeaux</a>, le souvenir de <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-lugdana">Lugdana</a>, les ombres qui rôdent et les héros à venir. »</p></div>
+<p>« Chantez, corbeaux, chantez la sombre Barovie,<br>
+Que la brume a bercée, que le soir a ravie.<br>
+Chantez donc <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-lugdana">Lugdana</a>, dont l’aube armait le cœur ;<br>
+Au <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-morninglord">Seigneur de l’Aube</a> elle vouait sa ferveur.<br>
+Le <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-campagne-holy-symbol-of-ravenkind">Symbole sacré du corbeau</a>, sa lumière,<br>
+Repoussait les terreurs de la nuit tout entière. »</p>
+<p>« Chantez, corbeaux, chantez la colline d’Antan,<br>
+Où surgit <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-chernovog">Chernovog</a>, terrible et triomphant.<br>
+Dieu vert, Seigneur démon, il appelait la guerre ;<br>
+Lugdana répondit, lasse mais téméraire.<br>
+Sous ses cheveux d’argent, son vieux regard brûlait ;<br>
+Son épée était prête et son écu brillait.<br>
+Guidée à travers l’ombre au cœur du sanctuaire,<br>
+Elle affronta le monstre au milieu du tonnerre. »</p>
+<p>« Chantez, corbeaux, chantez le sursaut de lumière<br>
+Du talisman brûlant au poing de la guerrière.<br>
+Son cri fendit la nuit ; son dieu guida sa lame,<br>
+Et son dernier assaut jaillit comme une flamme.<br>
+Le démon fut banni ; mais, le flanc déchiré,<br>
+Lugdana s’abattit sur le tertre sacré. »</p>
+<p>« Chantez, corbeaux, chantez l’ange venu des cieux ;<br>
+Lugdana vers son ombre ouvrit encor les yeux.<br>
+Bec d’ébène, ailes noires, il traversa la nuit ;<br>
+Il se posa près d’elle et la veilla sans bruit.<br>
+Le messager de l’Aube emporta le flambeau,<br>
+Refermant sur le don ses serres de corbeau. »</p>
+<p>« Chantez, corbeaux, chantez la gloire des anciens ;<br>
+Des récits à venir, vous serez les gardiens.<br>
+Gardez de Lugdana le nom dans vos mémoires,<br>
+Et portez jusqu’à nous le feu de ses victoires.<br>
+Veillez sur les héros qui marchent vers demain ;<br>
+Car l’ombre attend son heure au détour du chemin. »</p>
+<p>D’une voix plus sombre :</p>
+<p>« Pleurez, corbeaux, pleurez, tant que vos ailes tiennent ;<br>
+Déjà monte la nuit ; déjà les ombres viennent.<br>
+Pleurez vos nids brisés, vos familles fauchées,<br>
+Vos œufs que leurs doigts noirs vous auront arrachés.<br>
+Pleurez vos fiers héros, vos plus vaillants guerriers ;<br>
+Les ombres, d’un revers, sauront les balayer. »</p></div>
 
 À la fin du récit, tous les participants votent, <a href="../Appendices/Non-Player%20Characters.md#en-ireena-kolyana">Ireena</a>, <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-stanimir">Stanimir</a> et <a href="../Appendices/Non-Player%20Characters.md#pnj-arturi-radanavich">Arturi</a> en dernier : <a href="../Appendices/Non-Player%20Characters.md#en-ireena-kolyana">Ireena</a> choisit « À moitié vrai », <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-stanimir">Stanimir</a> « Vrai » et <a href="../Appendices/Non-Player%20Characters.md#pnj-arturi-radanavich">Arturi</a> « Faux ». <a href="../Appendices/Non-Player%20Characters.md#pnj-eliza">Eliza</a> révèle alors que son histoire était à moitié vraie.
 
@@ -547,6 +603,8 @@ Après le récit de l’un des joueurs, <a href="../Appendices/Non-Player%20Char
 <a id="en-arturis-tale" data-traduction="ancre"></a>
 ### Le conte d’Arturi
 Après les récits de trois joueurs, <a href="../Appendices/Non-Player%20Characters.md#pnj-arturi-radanavich">Arturi</a> raconte l’histoire suivante :
+
+<p><audio src="../audio/Arturi.mp3" title="Arturi"></audio></p>
 
 <div class="description">
 <p>Il était une fois un Renard, réputé pour sa sagesse et son habileté, qui vivait avec son renardeau dans les bois brumeux. Par une froide nuit de lune, deux Moineaux lui apportèrent leur enfant, dont le corps tremblant était saisi par les vrilles de la Mort. Le Renard recueillit l’oisillon dans son terrier, mais tout son savoir ne put le guérir et il rendit son dernier souffle entre ses pattes.</p>
@@ -560,6 +618,8 @@ Après les récits de trois joueurs, <a href="../Appendices/Non-Player%20Charact
 <a id="en-ireenas-tale" data-traduction="ancre"></a>
 ### L’histoire d’Ireena
 Après les récits de tous les joueurs, [Ireena](../Appendices/Non-Player%20Characters.md#en-ireena-kolyana), si elle est présente, raconte l’histoire suivante :
+
+<p><audio src="../audio/histoire_Ireena.mp3" title="histoire Ireena"></audio></p>
 
 <div class="description"><p>« Quand j’étais enfant, mon père nous a conduits, mon frère et moi, au bord d’un vaste lac paisible. Je me souviens du sable sous mes pieds nus et du clapotis des vagues contre la rive. </p>
 <p>« Puis un bruit a rompu le silence : un grondement sourd porté par le vent. En me retournant, j’ai vu une bête sortir du brouillard, un <a href="https://www.aidedd.org/dnd/monstres.php?vf=loup">loup</a> <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-dnd-wolf-monstre"><sup>fiche</sup></a> plus grand que tous ceux que j’avais jamais vus. Je me souviens encore de ses yeux jaunes, froids et affamés.</p>
@@ -578,6 +638,8 @@ Une fois le jeu terminé, <a href="../Appendices/Non-Player%20Characters.md#pnj-
 Un joueur réussissant un test de Charisme (Persuasion) DD 12 peut convaincre <a href="../Appendices/Non-Player%20Characters.md#pnj-arturi-radanavich">Arturi</a> d’avouer que les morts-vivants le poursuivent partout et le hantent chaque nuit depuis dix-huit ans. « Un homme a jadis juré que les morts-vivants m’emporteraient, dit-il. Ils n’y sont pas encore parvenus, mais n’ont jamais cessé d’essayer. » Il refuse d’en dire plus, ajoutant tristement : « Certains récits blessent le conteur. Je vous en prie, ne posez plus de questions. »
 
 <a href="../Appendices/Non-Player%20Characters.md#pnj-arturi-radanavich">Arturi</a> refuse toute offre de protection et se glisse dans la nuit. Il finit par s’installer dans les branches d’un grand arbre à 3 km du campement. Les morts-vivants apparaissent alors comme suit :
+
+![[Arc_C_0602885fca264f40940a39b2700677c9_BattleMap_24x18.webp]]
 
 * Trente minutes après son arrivée, douze **<a href="https://www.aidedd.org/dnd/monstres.php?vf=zombi">zombis</a> <a href="../Appendices/Bestiary.md#en-zombie"><sup>fiche</sup></a>** surgissent et errent au pied de l’arbre.
 * Deux heures plus tard, cinq **<a href="https://www.aidedd.org/dnd/monstres.php?vf=goule">goules</a> <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-dnd-ghoul-monstre"><sup>fiche</sup></a>** arrivent, griffent le tronc et hurlent.
@@ -609,6 +671,8 @@ Le buisson cache <a href="../Appendices/Non-Player%20Characters.md#pnj-eliza">El
 
 **Si les joueurs trouvent la cachette d’<a href="../Appendices/Non-Player%20Characters.md#pnj-eliza">Eliza</a>**, elle sort des fourrés, les mains levées en signe de paix. Elle leur assure ne leur vouloir aucun mal et insiste : seule la curiosité envers leur promenade nocturne l’a poussée à les suivre. « De sortie à minuit, quand seuls les monstres osent s’aventurer dehors ? souffle-t-elle, les yeux brillants. On pourrait croire que vous *préparez* quelque chose… Et une conteuse a toujours besoin de nouvelles histoires. »
 
+![[Arc_C_8f964ce9c6f547e599f32fea51f8eb6d.webp]]
+
 <a href="../Appendices/Non-Player%20Characters.md#pnj-eliza">Eliza</a> espère accompagner ouvertement les joueurs jusqu’à leur destination. S’ils refusent, elle « accepte » de retourner à l’étang de Tser, mais fait secrètement un détour pour reprendre leur piste. Toutefois, si les joueurs tentent de la convaincre que ce serait peine perdue et réussissent un test de Charisme (Intimidation) DD 15, elle regagne l’étang de Tser et y reste pour la nuit.
 
 **Si les joueurs menacent <a href="../Appendices/Non-Player%20Characters.md#pnj-eliza">Eliza</a>**, elle se rend immédiatement et s’en remet à leur pitié. Sur un test de Charisme (Intimidation) DD 15 réussi, elle révèle qu’elle « fait ses rapports au seigneur du château ». Si on lui demande pourquoi elle sert <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-strahd-von-zarovich">Strahd</a>, ses yeux brillent d’un soupçon de fanatisme et elle affirme avec ferveur qu’il est, ou devrait être, le « roi » des <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-vistani">Vistani</a>. « C’est lui qui nous a donné un foyer, murmure-t-elle avec révérence. Nous l’avons délivré de la mort et, par gratitude, il nous a délivrés de l’exil. »
@@ -617,6 +681,8 @@ Le buisson cache <a href="../Appendices/Non-Player%20Characters.md#pnj-eliza">El
 > <a href="../Appendices/Non-Player%20Characters.md#pnj-eliza">Eliza</a> admet volontiers que peu de <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-vistani">Vistani</a> partagent ses convictions ou sa loyauté envers <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-strahd-von-zarovich">Strahd</a>, ce qui la pousse à maudire leurs « ingrats » et leurs « infidèles ». Elle ne croit pas que la Barovie soit leur patrie ancestrale, mais y voit le nouveau foyer que <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-strahd-von-zarovich">Strahd</a> leur a trouvé.
 
 **Si les joueurs attaquent <a href="../Appendices/Non-Player%20Characters.md#pnj-eliza">Eliza</a>**, elle tente de s’enfuir dans les bois. Si elle y parvient, elle part aussitôt pour le château Ravenloft et ne revient pas à l’étang de Tser cette nuit-là. Si les joueurs la poursuivent, utilisez les règles de <span class="citation">Poursuites (<em>Guide du maître</em>, p. 252)</span> et la table des **Complications des poursuites en milieu sauvage**, avec les modifications suivantes :
+
+![[Arc_C_51f89aff2ead4b3fb7d0ce7fd6db1d52_BattleMap_64x48.webp]]
 
 * Remplacez la **<a href="https://www.aidedd.org/dnd/monstres.php?vf=nuee-d-insectes">nuée d’insectes</a> <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-dnd-swarm-of-insects-monstre"><sup>fiche</sup></a>** par une **<a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-campagne-swarm-of-biting-midges">nuée de moucherons piqueurs</a>** (utilisant le profil d’une **nuée de guêpes**).
 * Remplacez la ruée d’animaux effrayés par une ruée d’**<a href="https://www.aidedd.org/dnd/monstres.php?vf=elan">élans</a> <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-dnd-elk-monstre"><sup>fiche</sup></a>** affolés.
@@ -651,6 +717,8 @@ La silhouette est <a href="../Appendices/Non-Player%20Characters.md#en-madam-eva
 Si on la questionne davantage, <a href="../Appendices/Non-Player%20Characters.md#en-madam-eva">madame Eva</a> lève une main puis se tourne en silence vers le cimetière sans inscriptions près de la potence. Peu après commence la <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-march-of-the-dead">Marche des morts</a>, décrite dans <span class="citation"><a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-march-of-the-dead">Marche des morts</a> (p. 48)</span>.
 
 Une fois la marche commencée, <a href="../Appendices/Non-Player%20Characters.md#en-madam-eva">madame Eva</a> demande : « Tous les esprits de ce cortège ont un point commun. Devinez-vous lequel ? » Si les joueurs répondent correctement, elle poursuit : « Où pensez-vous qu’ils se rendent ? »
+
+![[Arc_C_035b11c589bc4914a66cfb25782a9383.webp]]
 
 Quelle que soit la réponse des joueurs, <a href="../Appendices/Non-Player%20Characters.md#en-madam-eva">madame Eva</a> partage les informations de <span class="citation"><a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-march-of-the-dead">Marche des morts</a> (p. 48)</span>, en réponse à leurs questions ou de sa propre initiative une fois le cortège entièrement sorti du cimetière.
 
@@ -859,7 +927,6 @@ Quand les joueurs quittent la zone, un joueur dont la Sagesse (Perception) passi
 Cette zone correspond pour l’essentiel à <span class="citation">Chutes de Tser (p. 37)</span>. À leur arrivée, les joueurs voient aussi un <span class="citation"><a href="https://www.aidedd.org/dnd/monstres.php?vf=revenant">revenant</a> <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-dnd-revenant-monstre"><sup>fiche</sup></a> (p. 31)</span> seul au milieu du pont. Ses mains reposent sur le pommeau de son épée, dont la lame est fermement plantée au sol.
 
 ![[Bridge Revenant.webp]]
-<span class="credit">« Le revenant du pont » par Caleb Cleveland. Soutenez-le sur <a href="https://patreon.com/calebisdrawing/">Patreon !</a></span>
 
 > [!lore]+ **La fureur de <a href="../Appendices/Non-Player%20Characters.md#en-commander-vladimir-horngaard">Vladimir</a>**
 >

@@ -1,5 +1,13 @@
 Les versions 3.0 et suivantes décrivent les travaux de **Curse of Strahd De-Reloaded**, par **LazyLuigi**. Le journal original de **DragnaCarta**, traduit en français, est conservé ensuite sans modification de ses dates.
 
+<a id="de-voix-arcs-b-c-brume-2026-12-08"></a>
+# Correctif 3.5.0.29 (8 décembre 2026)
+* Ajout de dix pistes audio dans [Arc B : Bienvenue en Barovie](../Act%20I%20-%20Into%20the%20Mists/Arc%20B%20-%20Welcome%20to%20Barovia.md), dont cinq autour de Doru, et nouvelle piste pour la prière de Donavich.
+* Ajout de quatre pistes audio et de huit illustrations dans [Arc C : Au cœur de la vallée](../Act%20I%20-%20Into%20the%20Mists/Arc%20C%20-%20Into%20the%20Valley.md), et nouvelle image du revenant du pont.
+* Le chant des corbeaux de l’arc C est réécrit en vers, avec une dernière strophe dite d’une voix plus sombre.
+* Ajout de quatre cartes de combat dans l’arc C, préparées pour la table de jeu.
+* Sur la table de jeu du lecteur, une brume à portée réglable, de 5 à 40 m : au-delà, les joueurs voient la carte floue sous des volutes, sans les créatures qui s’y trouvent, et les lumières y gardent leur halo.
+
 <a id="de-voix-arc-b-obscurite-2026-12-04"></a>
 # Correctif 3.5.0.28 (4 décembre 2026)
 * Ajout de cinq pistes audio dans [Arc B : Bienvenue en Barovie](../Act%20I%20-%20Into%20the%20Mists/Arc%20B%20-%20Welcome%20to%20Barovia.md) : l’extrait du guide de Van Richten, l’arrivée de Rahadin, sa proclamation, la dispute d’Ireena et d’Ismark, et la demande d’Ismark au matin.

@@ -512,6 +512,8 @@ Si des joueurs ont été aimables avec lui à la taverne ou au bazar, <a href=".
 ### Le siège
 Le crépuscule tombe peu après la fin des préparatifs. Lisez :
 
+<p><audio src="../audio/bataille-barovia.mp3" title="bataille-barovia"></audio></p>
+
 <div class="description">
 <p>Les dernières lueurs s'effacent du ciel et un silence inquiétant descend sur le village. Un vent glacial murmure dans les rues, chargé d'une faible odeur de décomposition, tandis que les feuilles des bois de Svalich bruissent au loin.</p>
 <p>Un hurlement à vous glacer le sang déchire la nuit, puis un deuxième, puis un troisième. La cacophonie de cris et de gémissements inhumains s'amplifie, résonnant de toutes parts dans la cuvette, tandis que la forêt lointaine semble prendre vie.</p>
@@ -615,6 +617,8 @@ Incapable de parler sous forme de <a href="https://www.aidedd.org/dnd/monstres.p
 ### Le dernier carré d'Ismark
 Si les joueurs la suivent, <a href="../Appendices/Non-Player%20Characters.md#en-muriel-vinshaw">Muriel</a> les guide vers l'ouest, en direction de la place, puis dans des ruelles derrière et autour de la taverne du Sang de la Vigne. Elle débouche enfin sur le côté nord de la rue, juste à l'ouest de la place. À l'arrivée des joueurs, lisez :
 
+<p><audio src="../audio/zombie.mp3" title="zombie"></audio></p>
+
 <div class="description">
 <p>Des dizaines de corps jonchent la rue, ensanglantés et immobiles. Une odeur âcre de pourriture et de mort emplit l'air, et le vent hurlant porte les cris de terreur.</p>
 <p>La barricade protégeant la place a été fracassée. Ses débris sont entourés d'un monceau de cadavres haut de presque 1,80 m. Sur la place, les enfants crient tandis que les vieillards et les infirmes contemplent la scène avec une horreur muette.</p>
@@ -623,11 +627,9 @@ Si les joueurs la suivent, <a href="../Appendices/Non-Player%20Characters.md#en-
 
 ![[Arc_B_8fb7b757b2a941dd95768c3fbd7824e5.webp]]
 
-![[Town-Square_4k_NoGrid_30x20_136PPI_Gloom_Fog_BattleMap_30x20.jpg]]
-
-
-
 <a href="../Appendices/Non-Player%20Characters.md#en-ismark-kolyanovich">Ismark</a>, qui utilise les caractéristiques d'un **<a href="https://www.aidedd.org/dnd/monstres.php?vf=veteran">vétéran</a> <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-dnd-veteran-monstre"><sup>fiche</sup></a>** et n'a plus que 40 points de vie, accueille volontiers toute aide contre le propagateur de peste. S'il tombe à 30 points de vie ou moins, il lui barre directement le chemin et effectue l'action Esquiver à chacun de ses tours, espérant le retarder assez longtemps pour que les joueurs le vainquent.
+
+![[Town-Square_4k_NoGrid_30x20_136PPI_Gloom_Fog_BattleMap_30x20.jpg]]
 
 Le propagateur de peste commence à 36 m du centre de la place et bénéficie des mêmes modifications que celui de [Le siège](#en-the-siege). Il n'utilise son ***Miasme virulent*** qu'en atteignant le centre de la place ou s'il tombe à 30 points de vie ou moins. À chaque round, il tente de se déplacer de toute sa vitesse en ligne droite vers la place. S'il en est empêché, il utilise ses ***Attaques multiples*** contre toute créature à portée. (Il ne cherche pas à contourner les créatures qui lui barrent le chemin, même si cela lui permettait d'atteindre sa destination.)
   
@@ -842,6 +844,8 @@ Si les joueurs suivent <a href="../Appendices/Non-Player%20Characters.md#en-isma
 
 <a href="../Appendices/Non-Player%20Characters.md#en-ismark-kolyanovich">Ismark</a> et les joueurs trouvent <a href="../Appendices/Non-Player%20Characters.md#pnj-kolyan-indirovich">Kolyan</a> et <a href="../Appendices/Non-Player%20Characters.md#en-ireena-kolyana">Ireena</a> dans le salon du premier niveau. Lisez :
 
+<p><audio src="../audio/mort-kolyan.mp3" title="mort-kolyan"></audio></p>
+
 <div class="description">
 <p>Une mare rouge entoure le corps immobile du bourgmestre. Ses yeux vitreux fixent le plafond sans le voir, tandis que le sang s'écoule d'une longue et élégante entaille sur sa poitrine. Non loin, <a href="../Appendices/Non-Player%20Characters.md#en-ireena-kolyana">Ireena</a> gît sur le tapis, sous une fenêtre condamnée dont les rideaux déchirés flottent paresseusement dans le vent froid.</p>
 </div>
@@ -1027,6 +1031,8 @@ La crypte correspond pour l'essentiel à <span class="citation">E5g. Crypte (p. 
 
 <a href="../Appendices/Non-Player%20Characters.md#en-doru">Doru</a>, un **<a href="https://www.aidedd.org/dnd/monstres.php?vf=vampirien">vampirien</a> <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-dnd-vampire-spawn-monstre"><sup>fiche</sup></a>**, a utilisé son trait ***Pattes d'araignée*** pour s'accrocher au plafond en entendant les joueurs approcher. Un joueur dont la Sagesse (Perception) passive atteint au moins 16 le repère automatiquement dans l'angle supérieur obscur, à l'autre bout de la pièce. Sinon, lisez ceci après un round :
 
+<p><audio src="../audio/Doru.mp3" title="Doru"></audio></p>
+
 <div class="description">
 <p>La voix tendue et lasse d'un jeune homme résonne dans les ténèbres au-dessus de vous. « Vous êtes venus me tuer, n'est-ce pas ? »</p>
 </div>
@@ -1098,6 +1104,8 @@ S'il apprend que <a href="../Appendices/Non-Player%20Characters.md#en-gertruda">
 ### L'épreuve de Doru
 Si les joueurs acceptent de l'exposer au sang frais, <a href="../Appendices/Non-Player%20Characters.md#en-doru">Doru</a> leur demande de garder le silence pendant qu'il résiste, et de l'abattre s'il succombe. Au début de l'épreuve, lisez :
 
+<p><audio src="../audio/Doru-test.mp3" title="Doru-test"></audio></p>
+
 <div class="description">
 <p>Les muscles de <a href="../Appendices/Non-Player%20Characters.md#en-doru">Doru</a> se tendent et il ferme les yeux de toutes ses forces. Quelques instants plus tard, ses narines se dilatent et un mince filet de salive coule sur ses lèvres. Il gémit, ses doigts griffus se crispant et tressaillant.</p>
 <p>« Quand viendront les ombres, murmure-t-il, je ne céderai pas. Les ténèbres détruisent, et la tentation est leur arme. J'affronterai la nuit et ses horreurs, et j'attendrai l'horizon. Car dans la lumière de l'amour du <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-morninglord">Seigneur de l'Aube</a>, seule peut demeurer la lumière. »</p>
@@ -1110,6 +1118,8 @@ Si les joueurs acceptent de l'exposer au sang frais, <a href="../Appendices/Non-
 Si <a href="../Appendices/Non-Player%20Characters.md#en-doru">Doru</a> succombe à sa soif (voir **<a href="../Appendices/Non-Player%20Characters.md#en-doru">Doru</a> s'en souviendra** ci-dessus), il s'immobilise un instant, puis attaque. Lancez l'initiative.
 
 S'il résiste, lisez plutôt :
+
+<p><audio src="../audio/Doru-success.mp3" title="Doru-success"></audio></p>
 
 <div class="description">
 <p>Après ce qui semble une éternité, le corps de <a href="../Appendices/Non-Player%20Characters.md#en-doru">Doru</a> se détend enfin. Ses muscles se relâchent, sa respiration se régularise et l'effort quitte son visage. Ses yeux restent clos un instant encore, puis s'ouvrent en papillonnant. Les crocs dans sa bouche se rétractent lentement, ne laissant que deux canines ordinaires.</p>
@@ -1131,6 +1141,8 @@ Si les joueurs rapportent le symbole sacré au <a href="../Appendices/Non-Player
 
 S'ils lui disent avoir tué <a href="../Appendices/Non-Player%20Characters.md#en-doru">Doru</a> pour l'obtenir, lisez :
 
+<p><audio src="../audio/Doru-mort.mp3" title="Doru-mort"></audio></p>
+
 <div class="description">
 <p>Les yeux de <a href="../Appendices/Non-Player%20Characters.md#en-father-donavich">Donavich</a> s'emplissent de larmes. Il serre le symbole entre ses mains si fort que ses jointures blanchissent. Un sanglot étranglé lui échappe tandis qu'il tombe à genoux, berçant le soleil comme un nourrisson. </p>
 <p>« Mon garçon… mon cher, mon précieux garçon, murmure-t-il d'une voix à peine audible. Que le <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-morninglord">Seigneur de l'Aube</a> me pardonne ce que j'ai fait, et ce que je n'ai pu faire. » </p>
@@ -1140,6 +1152,8 @@ S'ils lui disent avoir tué <a href="../Appendices/Non-Player%20Characters.md#en
 ![[Arc_B_6ab4decd0bf74fa0b969217614cb4e6f.webp]]
 
 S'ils ont épargné <a href="../Appendices/Non-Player%20Characters.md#en-doru">Doru</a> et transmettent son dernier message, lisez plutôt :
+
+<p><audio src="../audio/Doru-survie.mp3" title="Doru-survie"></audio></p>
 
 <div class="description">
 <p><a href="../Appendices/Non-Player%20Characters.md#en-father-donavich">Donavich</a> recule en trébuchant comme sous un coup, le visage pâle et les yeux écarquillés. Un instant, il reste muet. Puis un bruit douloureux, entre le hoquet et le sanglot, rompt le silence tandis qu'il serre le symbole contre sa poitrine. </p>
@@ -1155,7 +1169,7 @@ Le cimetière correspond à <span class="citation">E6. Cimetière (p. 48)</span>
 
 En entrant dans le cimetière, <a href="../Appendices/Non-Player%20Characters.md#en-father-donavich">Donavich</a> prend quatre <a href="https://www.aidedd.org/regles/equipement/materiel/">pelles</a> dans une remise attenante à l'église et les partage avec les joueurs. Lorsque la tombe est creusée et que l'aube paraît, il prie le <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-morninglord">Seigneur de l'Aube</a> pour la délivrance de <a href="../Appendices/Non-Player%20Characters.md#pnj-kolyan-indirovich">Kolyan</a> :
 
-<p><audio src="../audio/priere.mp3" title="priere"></audio></p>
+<p><audio src="../audio/Priere-Donavich.mp3" title="Priere-Donavich"></audio></p>
 
 <div class="description" style="text-align: center;">
 <p>Ô <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-morninglord">Seigneur de l'Aube</a>,<br>
@@ -1211,6 +1225,8 @@ Peu avant midi, si les joueurs ne la surveillaient pas, [Ismark](../Appendices/N
 
 Si les joueurs s'y rendent, lisez :
 
+<p><audio src="../audio/Départ-Barovia.mp3" title="Départ-Barovia"></audio></p>
+
 ![[Arc_B-Welcome_to_Barovia_1a9b3dbb.webp]]
 
 <div class="description">
@@ -1233,6 +1249,8 @@ Le bracelet d'argent, terni et manifestement vieux de plusieurs siècles, vaut 1
 ![[Arc_B_3063d92030bc47b68eb7bb86ae553938.webp]]
 
 <a href="../Appendices/Non-Player%20Characters.md#en-ireena-kolyana">Ireena</a> ignore qui est <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-tatyana-federovna">Tatyana</a>. (À son insu, ce bracelet a été offert par les parents de <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-tatyana-federovna">Tatyana Federovna</a> pour ses dix-huit ans. Il s'est perdu dans les bois de Svalich lorsque <a href="../Appendices/Index%20des%20personnages%20et%20cr%C3%A9atures.md#ref-nom-tatyana-federovna">Tatyana</a> s'est jetée du belvédère du château Ravenloft.)
+
+<p><audio src="../audio/Ireena-tree.mp3" title="Ireena-tree"></audio></p>
 
 Après avoir montré le contenu du <a href="https://www.aidedd.org/regles/equipement/materiel/">coffre</a>, <a href="../Appendices/Non-Player%20Characters.md#en-ireena-kolyana">Ireena</a> retire son écharpe, révélant les morsures à son cou. Elle les effleure du doigt et grimace. « Je ne sais pas pourquoi il ne m'a pas tuée ou transformée, dit-elle entre ses dents, les poings serrés. Je ne sais pas si c'est un jeu pervers ou s'il aime simplement voir souffrir les gens. »
 
