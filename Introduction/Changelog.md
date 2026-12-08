@@ -1,5 +1,9 @@
 Les versions 3.0 et suivantes décrivent les travaux de **Curse of Strahd De-Reloaded**, par **LazyLuigi**. Le journal original de **DragnaCarta**, traduit en français, est conservé ensuite sans modification de ses dates.
 
+<a id="de-siege-arc-b-2026-12-08"></a>
+# Correctif 3.5.0.30 (8 décembre 2026)
+* Ajout d’une illustration du début du siège dans [Arc B : Bienvenue en Barovie](../Act%20I%20-%20Into%20the%20Mists/Arc%20B%20-%20Welcome%20to%20Barovia.md).
+
 <a id="de-voix-arcs-b-c-brume-2026-12-08"></a>
 # Correctif 3.5.0.29 (8 décembre 2026)
 * Ajout de dix pistes audio dans [Arc B : Bienvenue en Barovie](../Act%20I%20-%20Into%20the%20Mists/Arc%20B%20-%20Welcome%20to%20Barovia.md), dont cinq autour de Doru, et nouvelle piste pour la prière de Donavich.

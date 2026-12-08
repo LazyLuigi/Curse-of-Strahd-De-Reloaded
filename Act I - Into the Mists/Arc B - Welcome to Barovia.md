@@ -519,6 +519,8 @@ Le crépuscule tombe peu après la fin des préparatifs. Lisez :
 <p>Un hurlement à vous glacer le sang déchire la nuit, puis un deuxième, puis un troisième. La cacophonie de cris et de gémissements inhumains s'amplifie, résonnant de toutes parts dans la cuvette, tandis que la forêt lointaine semble prendre vie.</p>
 </div>
 
+![[Arc_B_5674ded06dcc476caba54983b0a9f201.webp]]
+
 S'il est présent, <a href="../Appendices/Non-Player%20Characters.md#pnj-bildrath-cantemir">Bildrath</a> prend un air sombre et empoigne son arbalète. « Ça commence », murmure-t-il alors que le vacarme s'éteint de nouveau dans la nuit froide. <a href="../Appendices/Non-Player%20Characters.md#en-parriwimple">Parriwimple</a> acquiesce avec détermination et serre sa <a href="https://www.aidedd.org/regles/equipement/armes/">lance</a> contre sa poitrine.
 
 > [!info]+ **Une nuit sans lune**
